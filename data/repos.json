@@ -1,6 +1,6 @@
 {
   "owner": "mchittineni",
-  "generated_at": "2026-11-29T06:29:35Z",
+  "generated_at": "2026-11-29T20:09:30Z",
   "repositories": [
     "ultimate-devops-guide",
     "ultimate-ai-engineering-guide",
@@ -15,8 +15,8 @@
     "mchittineni-portfolio",
     "eks-terraform",
     "sports-monitor",
-    "aws-platform-engineering-lab",
     "repo-radar",
+    "aws-platform-engineering-lab",
     "certops",
     "cloud-platform-skills",
     "uk-river-flow",

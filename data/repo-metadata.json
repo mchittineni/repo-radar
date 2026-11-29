@@ -2,7 +2,7 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 58,
-    "forks": 26,
+    "forks": 27,
     "issues": 0,
     "lastUpdated": "2026-11-28T23:21:00Z",
     "lastCommit": "d6b82704de8a3d00edb714ea4638378a2e6d70ea"
@@ -10,7 +10,7 @@
   {
     "repo": "ultimate-ai-engineering-guide",
     "stars": 33,
-    "forks": 6,
+    "forks": 7,
     "issues": 0,
     "lastUpdated": "2026-11-25T18:19:39Z",
     "lastCommit": "d8a760e11a31bbe7843a690db601319f1a328144"
@@ -34,7 +34,7 @@
   {
     "repo": "fde-from-scratch",
     "stars": 3,
-    "forks": 1,
+    "forks": 2,
     "issues": 0,
     "lastUpdated": "2026-11-26T16:07:34Z",
     "lastCommit": "d1bcd69c923c3b77dd04e2be4ce08e37f0156684"
@@ -104,20 +104,20 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "repo-radar",
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-11-12T07:30:27Z",
+    "lastCommit": "3783ae8f331e39914713080dd295cb0b5e1ccf19"
+  },
+  {
     "repo": "aws-platform-engineering-lab",
     "stars": 1,
     "forks": 0,
     "issues": 2,
     "lastUpdated": "2026-11-08T02:42:41Z",
     "lastCommit": "a4681b2f35c4e6e30f90ca98815cc2fa0a550762"
-  },
-  {
-    "repo": "repo-radar",
-    "stars": 1,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-11-12T07:30:27Z",
-    "lastCommit": "aed4ad01c3c022f8e5fa8d431410ed03c9647bc4"
   },
   {
     "repo": "certops",
