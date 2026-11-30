@@ -6,7 +6,7 @@
 
 Every repository, star, commit, and CI result — refreshed automatically by GitHub Actions. 🤖
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--29%2020%3A09%20UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30%2007%3A11%20UTC-blue?style=flat-square)
 ![Repositories](https://img.shields.io/badge/Repositories-28-6f42c1?style=flat-square)
 ![Stars](https://img.shields.io/badge/Stars-132-f1c40f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
@@ -29,7 +29,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **28** | **132** | **49** | **12** | **21** | **22/28** | **1** |
+| **28** | **132** | **49** | **14** | **21** | **22/28** | **1** |
 
 ## 🏆 Star leaderboard
 
@@ -43,11 +43,11 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 ## ⏱️ Freshly pushed
 
-- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · 20 hours ago · [docs(readme): describe globe layout](https://github.com/mchittineni/ultimate-devops-guide/commit/d6b82704de8a3d00edb714ea4638378a2e6d70ea)
+- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · yesterday · [docs(readme): describe globe layout](https://github.com/mchittineni/ultimate-devops-guide/commit/d6b82704de8a3d00edb714ea4638378a2e6d70ea)
 - ✨ **[fde-from-scratch](https://github.com/mchittineni/fde-from-scratch)** · 3 days ago · [test: cover guides, csp, no-js fallback and dev server](https://github.com/mchittineni/fde-from-scratch/commit/d1bcd69c923c3b77dd04e2be4ce08e37f0156684)
 - ✨ **[ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide)** · 4 days ago · [Merge pull request #6 from mchittineni/docs/readme-badges](https://github.com/mchittineni/ultimate-ai-engineering-guide/commit/d8a760e11a31bbe7843a690db601319f1a328144)
-- 🌱 **[repo-radar](https://github.com/mchittineni/repo-radar)** · 2 weeks ago · [fix(git-tracker): auto-updated project status with latest...](https://github.com/mchittineni/repo-radar/commit/3783ae8f331e39914713080dd295cb0b5e1ccf19)
-- 🌱 **[mchittineni](https://github.com/mchittineni/mchittineni)** · 2 weeks ago · [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/95f2ce8af2fc586519c148f1c4f40edbdb74cae6)
+- 🌱 **[repo-radar](https://github.com/mchittineni/repo-radar)** · 2 weeks ago · [fix(git-tracker): auto-updated project status with latest...](https://github.com/mchittineni/repo-radar/commit/ef54f8d5f22c6b7a5f46c55f9aaef2eb08b9ed9c)
+- 🌱 **[mchittineni](https://github.com/mchittineni/mchittineni)** · 2 weeks ago · [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/a8ec2a8d917723e62a685915ac7239e6a3485b17)
 - 🌱 **[aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab)** · 3 weeks ago · [deps: bump the terraform group across 15 directories with...](https://github.com/mchittineni/aws-platform-engineering-lab/commit/a4681b2f35c4e6e30f90ca98815cc2fa0a550762)
 
 ## 🧬 Language mix
@@ -81,7 +81,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [mutual-fund-analysis-tracker](https://github.com/mchittineni/mutual-fund-analysis-tracker) | 385.7 KB | ⭐ 1 | 1 month ago |
 | 🌱 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 211.3 KB | ⭐ 2 | 1 month ago |
 | 🌱 [edge-content-engine](https://github.com/mchittineni/edge-content-engine) | 137.6 KB | ⭐ 1 | 1 month ago |
-| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 123.7 KB | ⭐ 58 | 20 hours ago |
+| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 123.7 KB | ⭐ 58 | yesterday |
 | 🌱 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 122.8 KB | ⭐ 1 | 3 weeks ago |
 | 🌱 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 100.3 KB | ⭐ 0 | 3 weeks ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 87.4 KB | ⭐ 1 | 3 weeks ago |
@@ -316,7 +316,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | # | Repository | ⭐ | 🍴 | 🐛 | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 58 | 27 | 0 | ✅ pass | 20 hours ago |
+| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 58 | 27 | 0 | ✅ pass | yesterday |
 | 🥈 | ✨ [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 33 | 7 | 0 | ✅ pass | 4 days ago |
 | 🥉 | 🌱 [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 6 | 2 | 0 | ✅ pass | 1 month ago |
 | 4 | 🌱 [mchittineni](https://github.com/mchittineni/mchittineni) | 4 | 1 | 0 | ✅ pass | 2 weeks ago |
@@ -329,10 +329,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 11 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 2 | 0 | 0 | ✅ pass | 1 month ago |
 | 12 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 2 | 1 | 0 | ✅ pass | 1 month ago |
 | 13 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2 | 0 | 0 | ✅ pass | 1 month ago |
-| 14 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 1 | 0 | 0 | 🔄 running | 2 weeks ago |
-| 15 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 1 | 0 | 2 | 🔄 running | 3 weeks ago |
-| 16 | 🌱 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 0 | ✅ pass | 3 weeks ago |
-| 17 | 🌱 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 1 | 2 | 0 | ✅ pass | 3 weeks ago |
+| 14 | 🌱 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 1 | 2 | 1 | ✅ pass | 3 weeks ago |
+| 15 | 🌱 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 1 | ✅ pass | 3 weeks ago |
+| 16 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 1 | 0 | 0 | 🔄 running | 2 weeks ago |
+| 17 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 1 | 0 | 2 | 🔄 running | 3 weeks ago |
 | 18 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 1 | 0 | 4 | ✅ pass | 3 weeks ago |
 | 19 | 🌱 [homebrew-tap](https://github.com/mchittineni/homebrew-tap) | 1 | 0 | 0 | ✅ pass | 3 weeks ago |
 | 20 | 🌱 [edge-content-engine](https://github.com/mchittineni/edge-content-engine) | 1 | 1 | 4 | ✅ pass | 1 month ago |
@@ -370,7 +370,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [docs(readme): describe globe layout](https://github.com/mchittineni/ultimate-devops-guide/commit/d6b82704de8a3d00edb714ea4638378a2e6d70ea) |
 | **Commit date** | `2026-11-23` |
 | **Author** | `mchittineni` |
-| **Repo updated** | `2026-11-28` (20 hours ago) |
+| **Repo updated** | `2026-11-28` (yesterday) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` |
 | **Topics** | `aws` · `azure` · `cicd` · `cloud-engineering` · `devops` · `devops-interview-questions` |
@@ -466,8 +466,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/95f2ce8af2fc586519c148f1c4f40edbdb74cae6) |
-| **Commit date** | `2026-11-29` |
+| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/a8ec2a8d917723e62a685915ac7239e6a3485b17) |
+| **Commit date** | `2026-11-30` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-11-12` (2 weeks ago) |
 | **License** | `MIT License` |
@@ -774,6 +774,71 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 </details>
 
+<!-- repo:cloud-platform-skills -->
+<details>
+<summary>
+  🌱
+  <strong><a href="https://github.com/mchittineni/cloud-platform-skills">Cloud & Platform Skills</a></strong>
+  &nbsp;<sub><code>cloud-platform-skills</code></sub> &nbsp;·&nbsp; <code>Active build</code>
+  &nbsp;·&nbsp; ⭐ 1
+  &nbsp;·&nbsp; 🍴 2
+  &nbsp;·&nbsp; CI ✅ pass
+  <br><sub>40+ eval-gated agent skills for cloud, platform, SRE, security, and FinOps work — portable across Claude Code, Antigravity/Gemini, Codex, Cursor, and Copilot.</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/mchittineni/cloud-platform-skills?style=flat-square)
+![Forks](https://img.shields.io/github/forks/mchittineni/cloud-platform-skills?style=flat-square)
+![Issues](https://img.shields.io/github/issues/mchittineni/cloud-platform-skills?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/mchittineni/cloud-platform-skills?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [ci(deps): bump actions/dependency-review-action](https://github.com/mchittineni/cloud-platform-skills/commit/82cc333eefd197017209209611da2592b3b47cc7) |
+| **Commit date** | `2026-11-23` |
+| **Author** | `dependabot[bot]` |
+| **Repo updated** | `2026-11-02` (3 weeks ago) |
+| **License** | `MIT License` |
+| **Languages** | 🐍 `Python` · 🔨 `Makefile` · 🐚 `Shell` |
+| **Topics** | `agent-skill` · `agent-skills` · `agentic-ai` · `ai` · `ai-agents` · `claude` |
+| **Tech stack** | `Python` · `Agent Skills` · `FinOps` · `SecOps` · `SRE` |
+
+<a href="https://github.com/mchittineni/cloud-platform-skills">Open repository →</a>
+
+</details>
+
+<!-- repo:certops -->
+<details>
+<summary>
+  🌱
+  <strong><a href="https://github.com/mchittineni/certops">certops</a></strong>
+  &nbsp;<sub><code>certops</code></sub>
+  &nbsp;·&nbsp; ⭐ 1
+  &nbsp;·&nbsp; 🍴 0
+  &nbsp;·&nbsp; CI ✅ pass
+  <br><sub>Certification practice for cloud, DevOps, Kubernetes, platform, FinOps, and security engineers. exam simulation, adaptive difficulty, and…</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/mchittineni/certops?style=flat-square)
+![Forks](https://img.shields.io/github/forks/mchittineni/certops?style=flat-square)
+![Issues](https://img.shields.io/github/issues/mchittineni/certops?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/mchittineni/certops?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [chore(deps): bump simple-icons](https://github.com/mchittineni/certops/commit/5cb64b13fdc6e3ef22376b6ed21846f2202dcc54) |
+| **Commit date** | `2026-11-23` |
+| **Author** | `dependabot[bot]` |
+| **Repo updated** | `2026-11-02` (3 weeks ago) |
+| **License** | `Other` |
+| **Languages** | 🟨 `JavaScript` · 🎨 `CSS` · 🌐 `HTML` |
+| **Topics** | `aws` · `aws-solutions-architect` · `azure` · `azure-administrator` · `certifications` · `cka` |
+
+<a href="https://github.com/mchittineni/certops">Open repository →</a>
+
+</details>
+
 <!-- repo:repo-radar -->
 <details>
 <summary>
@@ -794,7 +859,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/3783ae8f331e39914713080dd295cb0b5e1ccf19) |
+| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/ef54f8d5f22c6b7a5f46c55f9aaef2eb08b9ed9c) |
 | **Commit date** | `2026-11-29` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-11-12` (2 weeks ago) |
@@ -836,71 +901,6 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Topics** | _None_ |
 
 <a href="https://github.com/mchittineni/aws-platform-engineering-lab">Open repository →</a>
-
-</details>
-
-<!-- repo:certops -->
-<details>
-<summary>
-  🌱
-  <strong><a href="https://github.com/mchittineni/certops">certops</a></strong>
-  &nbsp;<sub><code>certops</code></sub>
-  &nbsp;·&nbsp; ⭐ 1
-  &nbsp;·&nbsp; 🍴 0
-  &nbsp;·&nbsp; CI ✅ pass
-  <br><sub>Certification practice for cloud, DevOps, Kubernetes, platform, FinOps, and security engineers. exam simulation, adaptive difficulty, and…</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/mchittineni/certops?style=flat-square)
-![Forks](https://img.shields.io/github/forks/mchittineni/certops?style=flat-square)
-![Issues](https://img.shields.io/github/issues/mchittineni/certops?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/mchittineni/certops?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [chore(deps): bump simple-icons](https://github.com/mchittineni/certops/commit/5cb64b13fdc6e3ef22376b6ed21846f2202dcc54) |
-| **Commit date** | `2026-11-23` |
-| **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-11-02` (3 weeks ago) |
-| **License** | `Other` |
-| **Languages** | 🟨 `JavaScript` · 🎨 `CSS` · 🌐 `HTML` |
-| **Topics** | `aws` · `aws-solutions-architect` · `azure` · `azure-administrator` · `certifications` · `cka` |
-
-<a href="https://github.com/mchittineni/certops">Open repository →</a>
-
-</details>
-
-<!-- repo:cloud-platform-skills -->
-<details>
-<summary>
-  🌱
-  <strong><a href="https://github.com/mchittineni/cloud-platform-skills">Cloud & Platform Skills</a></strong>
-  &nbsp;<sub><code>cloud-platform-skills</code></sub> &nbsp;·&nbsp; <code>Active build</code>
-  &nbsp;·&nbsp; ⭐ 1
-  &nbsp;·&nbsp; 🍴 2
-  &nbsp;·&nbsp; CI ✅ pass
-  <br><sub>40+ eval-gated agent skills for cloud, platform, SRE, security, and FinOps work — portable across Claude Code, Antigravity/Gemini, Codex, Cursor, and Copilot.</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/mchittineni/cloud-platform-skills?style=flat-square)
-![Forks](https://img.shields.io/github/forks/mchittineni/cloud-platform-skills?style=flat-square)
-![Issues](https://img.shields.io/github/issues/mchittineni/cloud-platform-skills?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/mchittineni/cloud-platform-skills?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [ci(deps): bump actions/dependency-review-action](https://github.com/mchittineni/cloud-platform-skills/commit/82cc333eefd197017209209611da2592b3b47cc7) |
-| **Commit date** | `2026-11-23` |
-| **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-11-02` (3 weeks ago) |
-| **License** | `MIT License` |
-| **Languages** | 🐍 `Python` · 🔨 `Makefile` · 🐚 `Shell` |
-| **Topics** | `agent-skill` · `agent-skills` · `agentic-ai` · `ai` · `ai-agents` · `claude` |
-| **Tech stack** | `Python` · `Agent Skills` · `FinOps` · `SecOps` · `SRE` |
-
-<a href="https://github.com/mchittineni/cloud-platform-skills">Open repository →</a>
 
 </details>
 

@@ -29,7 +29,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "95f2ce8af2fc586519c148f1c4f40edbdb74cae6"
+    "lastCommit": "a8ec2a8d917723e62a685915ac7239e6a3485b17"
   },
   {
     "repo": "fde-from-scratch",
@@ -104,12 +104,28 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "cloud-platform-skills",
+    "stars": 1,
+    "forks": 2,
+    "issues": 1,
+    "lastUpdated": "2026-11-02T10:46:11Z",
+    "lastCommit": "82cc333eefd197017209209611da2592b3b47cc7"
+  },
+  {
+    "repo": "certops",
+    "stars": 1,
+    "forks": 0,
+    "issues": 1,
+    "lastUpdated": "2026-11-02T10:46:23Z",
+    "lastCommit": "5cb64b13fdc6e3ef22376b6ed21846f2202dcc54"
+  },
+  {
     "repo": "repo-radar",
     "stars": 1,
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-11-12T07:30:27Z",
-    "lastCommit": "3783ae8f331e39914713080dd295cb0b5e1ccf19"
+    "lastCommit": "ef54f8d5f22c6b7a5f46c55f9aaef2eb08b9ed9c"
   },
   {
     "repo": "aws-platform-engineering-lab",
@@ -118,22 +134,6 @@
     "issues": 2,
     "lastUpdated": "2026-11-08T02:42:41Z",
     "lastCommit": "a4681b2f35c4e6e30f90ca98815cc2fa0a550762"
-  },
-  {
-    "repo": "certops",
-    "stars": 1,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-11-02T10:46:23Z",
-    "lastCommit": "5cb64b13fdc6e3ef22376b6ed21846f2202dcc54"
-  },
-  {
-    "repo": "cloud-platform-skills",
-    "stars": 1,
-    "forks": 2,
-    "issues": 0,
-    "lastUpdated": "2026-11-02T10:46:11Z",
-    "lastCommit": "82cc333eefd197017209209611da2592b3b47cc7"
   },
   {
     "repo": "uk-river-flow",
