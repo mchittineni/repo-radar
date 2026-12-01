@@ -29,7 +29,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "a8ec2a8d917723e62a685915ac7239e6a3485b17"
+    "lastCommit": "e2bc7f2d8a8dddb2dd5da2f2101973b86e05b04f"
   },
   {
     "repo": "fde-from-scratch",
@@ -38,6 +38,14 @@
     "issues": 0,
     "lastUpdated": "2026-11-26T16:07:34Z",
     "lastCommit": "d1bcd69c923c3b77dd04e2be4ce08e37f0156684"
+  },
+  {
+    "repo": "tf-arch-diagram-generator",
+    "stars": 2,
+    "forks": 1,
+    "issues": 1,
+    "lastUpdated": "2026-11-04T09:21:43Z",
+    "lastCommit": "dbe012dd657bd8f35365bf812dfc791dfe120909"
   },
   {
     "repo": "india-village-finder",
@@ -54,14 +62,6 @@
     "issues": 0,
     "lastUpdated": "2026-11-04T10:41:08Z",
     "lastCommit": "afc8c2c3b740e1091f76c80b407f314e25903a0e"
-  },
-  {
-    "repo": "tf-arch-diagram-generator",
-    "stars": 2,
-    "forks": 1,
-    "issues": 0,
-    "lastUpdated": "2026-11-04T09:21:43Z",
-    "lastCommit": "dbe012dd657bd8f35365bf812dfc791dfe120909"
   },
   {
     "repo": "Terraform-Scripts",
@@ -104,6 +104,14 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "repo-radar",
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-11-12T07:30:27Z",
+    "lastCommit": "9949d5013bc2d40a29cb098d002ac51cba08339e"
+  },
+  {
     "repo": "cloud-platform-skills",
     "stars": 1,
     "forks": 2,
@@ -118,14 +126,6 @@
     "issues": 1,
     "lastUpdated": "2026-11-02T10:46:23Z",
     "lastCommit": "5cb64b13fdc6e3ef22376b6ed21846f2202dcc54"
-  },
-  {
-    "repo": "repo-radar",
-    "stars": 1,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-11-12T07:30:27Z",
-    "lastCommit": "ef54f8d5f22c6b7a5f46c55f9aaef2eb08b9ed9c"
   },
   {
     "repo": "aws-platform-engineering-lab",
