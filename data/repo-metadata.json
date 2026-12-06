@@ -1,10 +1,10 @@
 [
   {
     "repo": "ultimate-devops-guide",
-    "stars": 59,
+    "stars": 60,
     "forks": 28,
     "issues": 0,
-    "lastUpdated": "2026-12-02T07:28:06Z",
+    "lastUpdated": "2026-12-05T20:39:46Z",
     "lastCommit": "d6b82704de8a3d00edb714ea4638378a2e6d70ea"
   },
   {
@@ -29,7 +29,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "449187fbee667b1f140aaabd016e2984bbebefdf"
+    "lastCommit": "4cc34f883042943a800541a833b776906d2cd923"
   },
   {
     "repo": "india-village-finder",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "9a6b92c1c3e8f9a3f3516e9a9edbb2ba02106cd3"
+    "lastCommit": "3014b397e18a14b0f37770d0c2f51d2d5ca1f53b"
   },
   {
     "repo": "uk-river-flow",
@@ -128,20 +128,20 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "aws-platform-engineering-lab",
+    "stars": 1,
+    "forks": 0,
+    "issues": 4,
+    "lastUpdated": "2026-11-08T02:42:41Z",
+    "lastCommit": "05b85bcc4b61b0c0ef4539edf86acdf062684b8e"
+  },
+  {
     "repo": "bengaluru-traffic",
     "stars": 1,
     "forks": 0,
     "issues": 1,
     "lastUpdated": "2026-12-03T15:22:08Z",
     "lastCommit": "d64c939c8bbf127968fc724ff46b6b007c848f64"
-  },
-  {
-    "repo": "aws-platform-engineering-lab",
-    "stars": 1,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-11-08T02:42:41Z",
-    "lastCommit": "05b85bcc4b61b0c0ef4539edf86acdf062684b8e"
   },
   {
     "repo": "certops",
