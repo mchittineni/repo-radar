@@ -9,18 +9,18 @@
   },
   {
     "repo": "ultimate-ai-engineering-guide",
-    "stars": 32,
-    "forks": 7,
+    "stars": 33,
+    "forks": 8,
     "issues": 0,
-    "lastUpdated": "2026-12-04T22:41:38Z",
+    "lastUpdated": "2026-12-10T12:08:20Z",
     "lastCommit": "d8a760e11a31bbe7843a690db601319f1a328144"
   },
   {
     "repo": "fde-from-scratch",
-    "stars": 7,
+    "stars": 8,
     "forks": 3,
     "issues": 1,
-    "lastUpdated": "2026-12-09T13:54:49Z",
+    "lastUpdated": "2026-12-10T06:53:19Z",
     "lastCommit": "d1bcd69c923c3b77dd04e2be4ce08e37f0156684"
   },
   {
@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "bb2ad09304987312332669d464e012ebb581240e"
+    "lastCommit": "abcbc35f61434f2a43fcc20c23de433bc860b5b7"
   },
   {
     "repo": "india-village-finder",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "38ad4cb7e91da683aac126f07587ea41979d1be9"
+    "lastCommit": "7d1a4a944180bf1c7ce79985803a8ed6ffd426bc"
   },
   {
     "repo": "tf-arch-diagram-generator",
