@@ -1,10 +1,10 @@
 [
   {
     "repo": "ultimate-devops-guide",
-    "stars": 65,
+    "stars": 66,
     "forks": 30,
     "issues": 0,
-    "lastUpdated": "2026-12-11T12:25:06Z",
+    "lastUpdated": "2026-12-12T09:56:38Z",
     "lastCommit": "d6b82704de8a3d00edb714ea4638378a2e6d70ea"
   },
   {
@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "6747093bee5772df8182aeaa57ace014ec6173ef"
+    "lastCommit": "195f514bee9c01f87fe91e4ec1879f21f4e18b21"
   },
   {
     "repo": "india-village-finder",
@@ -46,6 +46,14 @@
     "issues": 0,
     "lastUpdated": "2026-12-03T15:18:18Z",
     "lastCommit": "d1fc30ed38cc987e8abe1dfb0e8eef42ce84cd15"
+  },
+  {
+    "repo": "repo-radar",
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:24:51Z",
+    "lastCommit": "e8f6df0b2dc214bc2cd1cd1b6169b9b5dd0f5176"
   },
   {
     "repo": "iacsecbench",
@@ -62,14 +70,6 @@
     "issues": 0,
     "lastUpdated": "2026-12-03T15:27:17Z",
     "lastCommit": "06921e3e1b051f3d11904cdd98f418606823e147"
-  },
-  {
-    "repo": "repo-radar",
-    "stars": 2,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "c520233d3a781d6e402b0b534c57131bf2f319be"
   },
   {
     "repo": "tf-arch-diagram-generator",
@@ -131,7 +131,7 @@
     "repo": "aws-platform-engineering-lab",
     "stars": 1,
     "forks": 0,
-    "issues": 0,
+    "issues": 4,
     "lastUpdated": "2026-11-08T02:42:41Z",
     "lastCommit": "fbde090b5ee4a616b9dfec02546d5ef4c6b89b29"
   },
