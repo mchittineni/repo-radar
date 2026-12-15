@@ -2,34 +2,34 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 68,
-    "forks": 32,
-    "issues": 0,
+    "forks": 33,
+    "issues": 5,
     "lastUpdated": "2026-12-14T11:40:36Z",
-    "lastCommit": "d6b82704de8a3d00edb714ea4638378a2e6d70ea"
+    "lastCommit": "08eec671ba6ed5b5eb5e4db55dd25adab9cad3e9"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
     "stars": 33,
     "forks": 8,
-    "issues": 0,
+    "issues": 6,
     "lastUpdated": "2026-12-10T12:08:20Z",
-    "lastCommit": "d8a760e11a31bbe7843a690db601319f1a328144"
+    "lastCommit": "808367cc68284a7e9c74ee50df291c5a68876eed"
   },
   {
     "repo": "fde-from-scratch",
-    "stars": 8,
+    "stars": 9,
     "forks": 4,
-    "issues": 1,
-    "lastUpdated": "2026-12-10T06:53:19Z",
-    "lastCommit": "d1bcd69c923c3b77dd04e2be4ce08e37f0156684"
+    "issues": 12,
+    "lastUpdated": "2026-12-15T14:26:40Z",
+    "lastCommit": "4adaf1391c7ee711605ede7e3ba843712098ff15"
   },
   {
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
     "forks": 4,
-    "issues": 0,
+    "issues": 4,
     "lastUpdated": "2026-12-07T02:02:29Z",
-    "lastCommit": "9b9e6f5b429e26bb0bba4cb17ff118cd9af17eb5"
+    "lastCommit": "2f9d5b75f3b6fbb57dd2d1cba89436f76a7bf567"
   },
   {
     "repo": "mchittineni",
@@ -48,20 +48,20 @@
     "lastCommit": "d1fc30ed38cc987e8abe1dfb0e8eef42ce84cd15"
   },
   {
+    "repo": "repo-radar",
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:24:51Z",
+    "lastCommit": "dfb11ce973766614248b348da3554e857836b503"
+  },
+  {
     "repo": "iacsecbench",
     "stars": 2,
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-04T10:41:08Z",
     "lastCommit": "32cd3af74f25bc483cb339b44d7841df5098b190"
-  },
-  {
-    "repo": "repo-radar",
-    "stars": 2,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "f0784eb3ac0767dc430e39d150ec37ab724b2037"
   },
   {
     "repo": "uk-river-flow",
@@ -75,7 +75,7 @@
     "repo": "cloud-platform-skills",
     "stars": 2,
     "forks": 2,
-    "issues": 0,
+    "issues": 15,
     "lastUpdated": "2026-12-03T15:27:17Z",
     "lastCommit": "06921e3e1b051f3d11904cdd98f418606823e147"
   },
@@ -83,7 +83,7 @@
     "repo": "tf-arch-diagram-generator",
     "stars": 2,
     "forks": 3,
-    "issues": 1,
+    "issues": 14,
     "lastUpdated": "2026-11-04T09:21:43Z",
     "lastCommit": "ad22466998d1f67d7badc9956b6fd1108ec2316b"
   },
@@ -128,27 +128,35 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "certops",
+    "stars": 1,
+    "forks": 0,
+    "issues": 10,
+    "lastUpdated": "2026-11-02T10:46:23Z",
+    "lastCommit": "439145218d1fb2c9e39ee4decabc164c8c11de83"
+  },
+  {
     "repo": "aws-platform-engineering-lab",
     "stars": 1,
     "forks": 0,
-    "issues": 0,
+    "issues": 20,
     "lastUpdated": "2026-11-08T02:42:41Z",
     "lastCommit": "3e9868cec9ba6547c9f23ce0cc78ce9235011d47"
   },
   {
-    "repo": "certops",
+    "repo": "sprocketry",
     "stars": 1,
     "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-11-02T10:46:23Z",
-    "lastCommit": "45bc84845934ed56f240fbee5d626812e089b674"
+    "issues": 13,
+    "lastUpdated": "2026-12-15T14:26:44Z",
+    "lastCommit": "3f3bad51eef8d436da2ea4b8c13f09f97a3f2ad3"
   },
   {
     "repo": "bengaluru-traffic",
     "stars": 1,
     "forks": 0,
     "issues": 0,
-    "lastUpdated": "2026-12-03T15:22:08Z",
+    "lastUpdated": "2026-12-15T14:27:00Z",
     "lastCommit": "bfcb63b090e283050f40e4a65177a4f548718bb8"
   },
   {
@@ -166,6 +174,14 @@
     "issues": 0,
     "lastUpdated": "2026-11-02T10:50:09Z",
     "lastCommit": "f45ac7b387580b670d2c9bad21d8e02cc2d81c2e"
+  },
+  {
+    "repo": "community-tic-tac-toe",
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-15T14:26:53Z",
+    "lastCommit": "9bc677a7e6c8a349946596d1f605256e77e979da"
   },
   {
     "repo": "mutual-fund-analysis-tracker",
@@ -206,21 +222,5 @@
     "issues": 0,
     "lastUpdated": "2026-10-27T11:58:05Z",
     "lastCommit": "44449041ce4c781e08bda211bc968fe258881a7e"
-  },
-  {
-    "repo": "sprocketry",
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-11-02T10:49:24Z",
-    "lastCommit": "3f3bad51eef8d436da2ea4b8c13f09f97a3f2ad3"
-  },
-  {
-    "repo": "community-tic-tac-toe",
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-10-27T12:09:16Z",
-    "lastCommit": "9bc677a7e6c8a349946596d1f605256e77e979da"
   }
 ]
