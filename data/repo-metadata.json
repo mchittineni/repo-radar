@@ -2,34 +2,34 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 69,
-    "forks": 33,
-    "issues": 14,
+    "forks": 34,
+    "issues": 12,
     "lastUpdated": "2026-12-15T18:03:31Z",
-    "lastCommit": "08eec671ba6ed5b5eb5e4db55dd25adab9cad3e9"
+    "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
     "stars": 35,
     "forks": 8,
-    "issues": 14,
+    "issues": 15,
     "lastUpdated": "2026-12-15T18:03:54Z",
-    "lastCommit": "808367cc68284a7e9c74ee50df291c5a68876eed"
+    "lastCommit": "0a53ccbeb3bb602068eb07c312d0430698fea562"
   },
   {
     "repo": "fde-from-scratch",
     "stars": 9,
     "forks": 5,
-    "issues": 13,
+    "issues": 11,
     "lastUpdated": "2026-12-15T14:26:40Z",
-    "lastCommit": "4adaf1391c7ee711605ede7e3ba843712098ff15"
+    "lastCommit": "a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba"
   },
   {
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
     "forks": 4,
-    "issues": 13,
+    "issues": 14,
     "lastUpdated": "2026-12-07T02:02:29Z",
-    "lastCommit": "2f9d5b75f3b6fbb57dd2d1cba89436f76a7bf567"
+    "lastCommit": "740e0f8e7d0912a117c7b926af983f1152e23e93"
   },
   {
     "repo": "mchittineni",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "df457fdb47a3bf7157c8c0f55c787c0e3b46c8ff"
+    "lastCommit": "3b2e5c049de9f771359481099ab58b714065481c"
   },
   {
     "repo": "iacsecbench",
@@ -128,6 +128,14 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "edge-content-engine",
+    "stars": 1,
+    "forks": 1,
+    "issues": 0,
+    "lastUpdated": "2026-10-27T12:00:22Z",
+    "lastCommit": "be347922a8309cd3beb23446effe4bef6114cc55"
+  },
+  {
     "repo": "certops",
     "stars": 1,
     "forks": 0,
@@ -158,14 +166,6 @@
     "issues": 0,
     "lastUpdated": "2026-12-15T14:27:00Z",
     "lastCommit": "bfcb63b090e283050f40e4a65177a4f548718bb8"
-  },
-  {
-    "repo": "edge-content-engine",
-    "stars": 1,
-    "forks": 1,
-    "issues": 4,
-    "lastUpdated": "2026-10-27T12:00:22Z",
-    "lastCommit": "be347922a8309cd3beb23446effe4bef6114cc55"
   },
   {
     "repo": "homebrew-tap",
