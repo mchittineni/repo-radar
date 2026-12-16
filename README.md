@@ -6,9 +6,9 @@
 
 Every repository, star, commit, and CI result — refreshed automatically by GitHub Actions. 🤖
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--15%2014%3A47%20UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--16%2005%3A44%20UTC-blue?style=flat-square)
 ![Repositories](https://img.shields.io/badge/Repositories-28-6f42c1?style=flat-square)
-![Stars](https://img.shields.io/badge/Stars-156-f1c40f?style=flat-square)
+![Stars](https://img.shields.io/badge/Stars-159-f1c40f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
 [![CI](https://github.com/mchittineni/repo-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/repo-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -29,26 +29,26 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **28** | **156** | **63** | **108** | **21** | **24/28** | **5** |
+| **28** | **159** | **64** | **330** | **21** | **23/28** | **6** |
 
 ## 🏆 Star leaderboard
 
 | | Repository | Stars | |
 |:--:|------------|:------|--:|
-| 🥇 | [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | `██████████████████` | **68** |
-| 🥈 | [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | `█████████░░░░░░░░░` | **33** |
+| 🥇 | [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | `██████████████████` | **69** |
+| 🥈 | [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | `█████████░░░░░░░░░` | **35** |
 | 🥉 | [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | `██░░░░░░░░░░░░░░░░` | **9** |
 | 4. | [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | `██░░░░░░░░░░░░░░░░` | **7** |
 | 5. | [mchittineni](https://github.com/mchittineni/mchittineni) | `█░░░░░░░░░░░░░░░░░` | **4** |
 
 ## ⏱️ Freshly pushed
 
-- 🔥 **[bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic)** · just now · [build(deps): bump the python group with 5 updates](https://github.com/mchittineni/bengaluru-traffic/commit/bfcb63b090e283050f40e4a65177a4f548718bb8)
-- 🔥 **[community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe)** · just now · [chore(game): move by mchittineni [skip ci]](https://github.com/mchittineni/community-tic-tac-toe/commit/9bc677a7e6c8a349946596d1f605256e77e979da)
-- 🔥 **[sprocketry](https://github.com/mchittineni/sprocketry)** · just now · [build(deps): bump the images group across 2 directories w...](https://github.com/mchittineni/sprocketry/commit/3f3bad51eef8d436da2ea4b8c13f09f97a3f2ad3)
-- 🔥 **[fde-from-scratch](https://github.com/mchittineni/fde-from-scratch)** · just now · [docs: update readme counts and changelog](https://github.com/mchittineni/fde-from-scratch/commit/4adaf1391c7ee711605ede7e3ba843712098ff15)
-- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · yesterday · [docs(contributing): explain automatic labels](https://github.com/mchittineni/ultimate-devops-guide/commit/08eec671ba6ed5b5eb5e4db55dd25adab9cad3e9)
-- ✨ **[ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide)** · 5 days ago · [Merge pull request #18 from mchittineni/ci/pr-label-trigger](https://github.com/mchittineni/ultimate-ai-engineering-guide/commit/808367cc68284a7e9c74ee50df291c5a68876eed)
+- 🔥 **[ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide)** · 11 hours ago · [Merge pull request #18 from mchittineni/ci/pr-label-trigger](https://github.com/mchittineni/ultimate-ai-engineering-guide/commit/808367cc68284a7e9c74ee50df291c5a68876eed)
+- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · 11 hours ago · [docs(contributing): explain automatic labels](https://github.com/mchittineni/ultimate-devops-guide/commit/08eec671ba6ed5b5eb5e4db55dd25adab9cad3e9)
+- 🔥 **[bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic)** · 15 hours ago · [build(deps): bump the python group with 5 updates](https://github.com/mchittineni/bengaluru-traffic/commit/bfcb63b090e283050f40e4a65177a4f548718bb8)
+- 🔥 **[community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe)** · 15 hours ago · [chore(game): move by mchittineni [skip ci]](https://github.com/mchittineni/community-tic-tac-toe/commit/9bc677a7e6c8a349946596d1f605256e77e979da)
+- 🔥 **[sprocketry](https://github.com/mchittineni/sprocketry)** · 15 hours ago · [build(deps): bump the images group across 2 directories w...](https://github.com/mchittineni/sprocketry/commit/3f3bad51eef8d436da2ea4b8c13f09f97a3f2ad3)
+- 🔥 **[fde-from-scratch](https://github.com/mchittineni/fde-from-scratch)** · 15 hours ago · [docs: update readme counts and changelog](https://github.com/mchittineni/fde-from-scratch/commit/4adaf1391c7ee711605ede7e3ba843712098ff15)
 
 ## 🧬 Language mix
 
@@ -60,15 +60,15 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
 | 🌱 [certops](https://github.com/mchittineni/certops) | 47.6 MB | ⭐ 1 | 1 month ago |
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 425.6 KB | ⭐ 9 | just now |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 425.6 KB | ⭐ 9 | 15 hours ago |
 | ✨ [india-village-finder](https://github.com/mchittineni/india-village-finder) | 420.8 KB | ⭐ 3 | 1 week ago |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 382.3 KB | ⭐ 2 | 1 month ago |
 | ✨ [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 96.9 KB | ⭐ 2 | 1 week ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 25.9 KB | ⭐ 1 | just now |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 25.9 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [blast-radius-check](https://github.com/mchittineni/blast-radius-check) | 5.6 KB | ⭐ 1 | 1 month ago |
 | 🌱 [blast-radius-indexer](https://github.com/mchittineni/blast-radius-indexer) | 5.2 KB | ⭐ 1 | 1 month ago |
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2.0 KB | ⭐ 2 | 1 month ago |
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 1.2 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 1.2 KB | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -81,17 +81,17 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [mutual-fund-analysis-tracker](https://github.com/mchittineni/mutual-fund-analysis-tracker) | 385.7 KB | ⭐ 1 | 1 month ago |
 | ✨ [india-village-finder](https://github.com/mchittineni/india-village-finder) | 230.0 KB | ⭐ 3 | 1 week ago |
 | 🌱 [edge-content-engine](https://github.com/mchittineni/edge-content-engine) | 137.6 KB | ⭐ 1 | 1 month ago |
-| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 126.1 KB | ⭐ 68 | yesterday |
+| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 126.1 KB | ⭐ 69 | 11 hours ago |
 | ✨ [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 122.8 KB | ⭐ 2 | 1 week ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 100.3 KB | ⭐ 1 | just now |
-| ✨ [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 89.7 KB | ⭐ 33 | 5 days ago |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 100.3 KB | ⭐ 1 | 15 hours ago |
+| 🔥 [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 89.7 KB | ⭐ 35 | 11 hours ago |
 | ✨ [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 87.4 KB | ⭐ 2 | 1 week ago |
-| ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 86.5 KB | ⭐ 7 | 1 week ago |
+| ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 87.1 KB | ⭐ 7 | 1 week ago |
 | 🌱 [ai-job-serve](https://github.com/mchittineni/ai-job-serve) | 71.1 KB | ⭐ 2 | 1 month ago |
 | ✨ [repo-radar](https://github.com/mchittineni/repo-radar) | 52.0 KB | ⭐ 2 | 1 week ago |
-| 🔥 [community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe) | 17.4 KB | ⭐ 1 | just now |
+| 🔥 [community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe) | 17.4 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 17.3 KB | ⭐ 2 | 1 month ago |
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 13.9 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 13.9 KB | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -102,7 +102,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 |------------|-----:|------:|---------|
 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 254.3 KB | ⭐ 1 | 1 month ago |
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 212.5 KB | ⭐ 2 | 1 month ago |
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 137.6 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 137.6 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 66.4 KB | ⭐ 2 | 1 month ago |
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 52.2 KB | ⭐ 2 | 1 month ago |
 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 50.6 KB | ⭐ 2 | 1 month ago |
@@ -110,7 +110,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [gke-terraform](https://github.com/mchittineni/gke-terraform) | 25.7 KB | ⭐ 1 | 1 month ago |
 | 🌱 [aks-terraform](https://github.com/mchittineni/aks-terraform) | 22.9 KB | ⭐ 1 | 1 month ago |
 | 🌱 [Terraform-Scripts](https://github.com/mchittineni/Terraform-Scripts) | 22.4 KB | ⭐ 2 | 1 month ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 6.2 KB | ⭐ 1 | just now |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 6.2 KB | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -122,7 +122,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 185.1 KB | ⭐ 2 | 1 month ago |
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 179.8 KB | ⭐ 2 | 1 month ago |
 | 🌱 [blast-radius-indexer](https://github.com/mchittineni/blast-radius-indexer) | 83.8 KB | ⭐ 1 | 1 month ago |
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 70.9 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 70.9 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [blast-radius-check](https://github.com/mchittineni/blast-radius-check) | 56.6 KB | ⭐ 1 | 1 month ago |
 
 </details>
@@ -134,11 +134,11 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 |------------|-----:|------:|---------|
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 186.7 KB | ⭐ 2 | 1 month ago |
 | ✨ [india-village-finder](https://github.com/mchittineni/india-village-finder) | 34.7 KB | ⭐ 3 | 1 week ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 10.5 KB | ⭐ 1 | just now |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 10.5 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [edge-content-engine](https://github.com/mchittineni/edge-content-engine) | 10.4 KB | ⭐ 1 | 1 month ago |
 | ✨ [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 7.5 KB | ⭐ 2 | 1 week ago |
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 3.4 KB | ⭐ 9 | just now |
-| 🌱 [certops](https://github.com/mchittineni/certops) | 1.8 KB | ⭐ 1 | 1 month ago |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 3.4 KB | ⭐ 9 | 15 hours ago |
+| 🌱 [certops](https://github.com/mchittineni/certops) | 1.9 KB | ⭐ 1 | 1 month ago |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 1.1 KB | ⭐ 2 | 1 month ago |
 
 </details>
@@ -148,10 +148,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 69.1 KB | ⭐ 9 | just now |
-| 🌱 [certops](https://github.com/mchittineni/certops) | 55.2 KB | ⭐ 1 | 1 month ago |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 69.1 KB | ⭐ 9 | 15 hours ago |
+| 🌱 [certops](https://github.com/mchittineni/certops) | 56.6 KB | ⭐ 1 | 1 month ago |
 | ✨ [india-village-finder](https://github.com/mchittineni/india-village-finder) | 29.5 KB | ⭐ 3 | 1 week ago |
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 22.7 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 22.7 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 18.2 KB | ⭐ 2 | 1 month ago |
 | ✨ [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 15.2 KB | ⭐ 2 | 1 week ago |
 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 10.7 KB | ⭐ 2 | 1 month ago |
@@ -183,7 +183,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 40.8 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 40.8 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 10.0 KB | ⭐ 2 | 1 month ago |
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 6.7 KB | ⭐ 2 | 1 month ago |
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 5.6 KB | ⭐ 2 | 1 month ago |
@@ -200,7 +200,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 45.6 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 45.6 KB | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -210,7 +210,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 10.1 KB | ⭐ 2 | 1 month ago |
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 8.4 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 8.4 KB | ⭐ 1 | 15 hours ago |
 | ✨ [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 5.6 KB | ⭐ 2 | 1 week ago |
 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 5.1 KB | ⭐ 1 | 1 month ago |
 | 🌱 [edge-content-engine](https://github.com/mchittineni/edge-content-engine) | 3.6 KB | ⭐ 1 | 1 month ago |
@@ -222,7 +222,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 25.0 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 25.0 KB | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -231,7 +231,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 19.3 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 19.3 KB | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -249,7 +249,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 17.9 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 17.9 KB | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -258,7 +258,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 7.0 KB | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 7.0 KB | ⭐ 1 | 15 hours ago |
 | 🌱 [edge-content-engine](https://github.com/mchittineni/edge-content-engine) | 2.4 KB | ⭐ 1 | 1 month ago |
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 775 B | ⭐ 2 | 1 month ago |
 
@@ -306,7 +306,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 1016 B | ⭐ 1 | just now |
+| 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 1016 B | ⭐ 1 | 15 hours ago |
 
 </details>
 
@@ -316,34 +316,34 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | # | Repository | ⭐ | 🍴 | 🐛 | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 68 | 33 | 5 | ✅ pass | yesterday |
-| 🥈 | ✨ [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 33 | 8 | 6 | ✅ pass | 5 days ago |
-| 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 9 | 4 | 12 | ✅ pass | just now |
-| 4 | ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 4 | 4 | ✅ pass | 1 week ago |
+| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 69 | 33 | 14 | ✅ pass | 11 hours ago |
+| 🥈 | 🔥 [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 35 | 8 | 14 | ✅ pass | 11 hours ago |
+| 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 9 | 5 | 13 | 🔄 running | 15 hours ago |
+| 4 | ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 4 | 13 | ✅ pass | 1 week ago |
 | 5 | 🌱 [mchittineni](https://github.com/mchittineni/mchittineni) | 4 | 1 | 0 | ✅ pass | 1 month ago |
-| 6 | ✨ [india-village-finder](https://github.com/mchittineni/india-village-finder) | 3 | 2 | 0 | ✅ pass | 1 week ago |
+| 6 | ✨ [india-village-finder](https://github.com/mchittineni/india-village-finder) | 3 | 2 | 30 | ✅ pass | 1 week ago |
 | 7 | ✨ [repo-radar](https://github.com/mchittineni/repo-radar) | 2 | 0 | 0 | 🔄 running | 1 week ago |
 | 8 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 2 | 1 | 0 | ✅ pass | 1 month ago |
 | 9 | ✨ [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 2 | 0 | 5 | ✅ pass | 1 week ago |
-| 10 | ✨ [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 2 | 2 | 15 | ✅ pass | 1 week ago |
-| 11 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 2 | 3 | 14 | ✅ pass | 1 month ago |
-| 12 | 🌱 [Terraform-Scripts](https://github.com/mchittineni/Terraform-Scripts) | 2 | 1 | 0 | · none | 1 month ago |
+| 10 | ✨ [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 2 | 2 | 23 | ✅ pass | 1 week ago |
+| 11 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 2 | 3 | 22 | ✅ pass | 1 month ago |
+| 12 | 🌱 [Terraform-Scripts](https://github.com/mchittineni/Terraform-Scripts) | 2 | 1 | 10 | · none | 1 month ago |
 | 13 | 🌱 [ai-job-serve](https://github.com/mchittineni/ai-job-serve) | 2 | 0 | 0 | ✅ pass | 1 month ago |
 | 14 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 2 | 0 | 0 | ✅ pass | 1 month ago |
-| 15 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 2 | 1 | 0 | ✅ pass | 1 month ago |
-| 16 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2 | 0 | 0 | ✅ pass | 1 month ago |
-| 17 | 🌱 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 10 | ✅ pass | 1 month ago |
-| 18 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 1 | 0 | 20 | 🔄 running | 1 month ago |
-| 19 | 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 1 | 0 | 13 | ❌ fail | just now |
-| 20 | 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 1 | 0 | 0 | ✅ pass | just now |
+| 15 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 2 | 1 | 24 | ✅ pass | 1 month ago |
+| 16 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2 | 0 | 36 | ✅ pass | 1 month ago |
+| 17 | 🌱 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 19 | ✅ pass | 1 month ago |
+| 18 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 1 | 0 | 29 | 🔄 running | 1 month ago |
+| 19 | 🔥 [sprocketry](https://github.com/mchittineni/sprocketry) | 1 | 0 | 24 | ❌ fail | 15 hours ago |
+| 20 | 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 1 | 0 | 0 | ✅ pass | 15 hours ago |
 | 21 | 🌱 [edge-content-engine](https://github.com/mchittineni/edge-content-engine) | 1 | 1 | 4 | ✅ pass | 1 month ago |
 | 22 | 🌱 [homebrew-tap](https://github.com/mchittineni/homebrew-tap) | 1 | 0 | 0 | ✅ pass | 1 month ago |
-| 23 | 🔥 [community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe) | 1 | 0 | 0 | ✅ pass | just now |
+| 23 | 🔥 [community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe) | 1 | 0 | 0 | ✅ pass | 15 hours ago |
 | 24 | 🌱 [mutual-fund-analysis-tracker](https://github.com/mchittineni/mutual-fund-analysis-tracker) | 1 | 1 | 0 | ✅ pass | 1 month ago |
-| 25 | 🌱 [aks-terraform](https://github.com/mchittineni/aks-terraform) | 1 | 0 | 0 | ✅ pass | 1 month ago |
+| 25 | 🌱 [aks-terraform](https://github.com/mchittineni/aks-terraform) | 1 | 0 | 25 | ✅ pass | 1 month ago |
 | 26 | 🌱 [blast-radius-check](https://github.com/mchittineni/blast-radius-check) | 1 | 1 | 0 | ✅ pass | 1 month ago |
 | 27 | 🌱 [blast-radius-indexer](https://github.com/mchittineni/blast-radius-indexer) | 1 | 0 | 0 | ✅ pass | 1 month ago |
-| 28 | 🌱 [gke-terraform](https://github.com/mchittineni/gke-terraform) | 1 | 0 | 0 | ✅ pass | 1 month ago |
+| 28 | 🌱 [gke-terraform](https://github.com/mchittineni/gke-terraform) | 1 | 0 | 25 | ✅ pass | 1 month ago |
 
 <sub>Click any repository below to expand commit info, languages, and topics.</sub>
 
@@ -353,7 +353,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   🔥
   <strong><a href="https://github.com/mchittineni/ultimate-devops-guide">Ultimate DevOps Guide</a></strong>
   &nbsp;<sub><code>ultimate-devops-guide</code></sub> &nbsp;·&nbsp; <code>Flagship</code>
-  &nbsp;·&nbsp; ⭐ 68
+  &nbsp;·&nbsp; ⭐ 69
   &nbsp;·&nbsp; 🍴 33
   &nbsp;·&nbsp; CI ✅ pass
   <br><sub>500+ DevOps, SRE, security, cloud, and platform engineering interview questions across 40 topics, each with a short answer, detail, worked example, and interview tips.</sub>
@@ -370,7 +370,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [docs(contributing): explain automatic labels](https://github.com/mchittineni/ultimate-devops-guide/commit/08eec671ba6ed5b5eb5e4db55dd25adab9cad3e9) |
 | **Commit date** | `2026-12-15` |
 | **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-14` (yesterday) |
+| **Repo updated** | `2026-12-15` (11 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` |
 | **Topics** | `aws` · `azure` · `cicd` · `cloud-engineering` · `devops` · `devops-interview-questions` |
@@ -383,10 +383,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 <!-- repo:ultimate-ai-engineering-guide -->
 <details>
 <summary>
-  ✨
+  🔥
   <strong><a href="https://github.com/mchittineni/ultimate-ai-engineering-guide">Ultimate AI Engineering Guide</a></strong>
   &nbsp;<sub><code>ultimate-ai-engineering-guide</code></sub> &nbsp;·&nbsp; <code>Flagship</code>
-  &nbsp;·&nbsp; ⭐ 33
+  &nbsp;·&nbsp; ⭐ 35
   &nbsp;·&nbsp; 🍴 8
   &nbsp;·&nbsp; CI ✅ pass
   <br><sub>100+ AI, GenAI, LLM, agentic-AI, and LLMOps interview questions across 10 topics, each with a short answer, detail, worked example, and interview tips.</sub>
@@ -403,7 +403,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [Merge pull request #18 from mchittineni/ci/pr-label-trigger](https://github.com/mchittineni/ultimate-ai-engineering-guide/commit/808367cc68284a7e9c74ee50df291c5a68876eed) |
 | **Commit date** | `2026-12-15` |
 | **Author** | `Manideep Chittineni` |
-| **Repo updated** | `2026-12-10` (5 days ago) |
+| **Repo updated** | `2026-12-15` (11 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` |
 | **Topics** | `agentic-ai` · `ai-engineering` · `ai-platform` · `ai-systems-architect` · `forward-deployed-engineer` · `generative-ai` |
@@ -420,8 +420,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   <strong><a href="https://github.com/mchittineni/fde-from-scratch">fde-from-scratch</a></strong>
   &nbsp;<sub><code>fde-from-scratch</code></sub>
   &nbsp;·&nbsp; ⭐ 9
-  &nbsp;·&nbsp; 🍴 4
-  &nbsp;·&nbsp; CI ✅ pass
+  &nbsp;·&nbsp; 🍴 5
+  &nbsp;·&nbsp; CI 🔄 running
   <br><sub>A free, open-source field guide to becoming a Forward Deployed Engineer: guided learning tracks, hands-on labs, a vetted resource library…</sub>
 </summary>
 <br>
@@ -436,7 +436,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [docs: update readme counts and changelog](https://github.com/mchittineni/fde-from-scratch/commit/4adaf1391c7ee711605ede7e3ba843712098ff15) |
 | **Commit date** | `2026-12-15` |
 | **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-15` (just now) |
+| **Repo updated** | `2026-12-15` (15 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🟨 `JavaScript` · 🎨 `CSS` · 🌐 `HTML` |
 | **Topics** | `applied-ai` · `career-development` · `data-engineering` · `education` · `fde` · `field-engineering` |
@@ -498,8 +498,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/bbadc818eb4ba0dc148afaeb504d94aae44ae0af) |
-| **Commit date** | `2026-12-15` |
+| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/2cd87c00970593fd0ae2cfae879ef4d661c67578) |
+| **Commit date** | `2026-12-16` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-11-12` (1 month ago) |
 | **License** | `MIT License` |
@@ -564,7 +564,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/dfb11ce973766614248b348da3554e857836b503) |
+| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/df457fdb47a3bf7157c8c0f55c787c0e3b46c8ff) |
 | **Commit date** | `2026-12-15` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-12-03` (1 week ago) |
@@ -959,7 +959,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [build(deps): bump the images group across 2 directories with 1 update](https://github.com/mchittineni/sprocketry/commit/3f3bad51eef8d436da2ea4b8c13f09f97a3f2ad3) |
 | **Commit date** | `2026-12-01` |
 | **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-12-15` (just now) |
+| **Repo updated** | `2026-12-15` (15 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🏗️ `HCL` · 🔷 `TypeScript` · ☕ `Java` · 🐚 `Shell` · 🦀 `Rust` |
 | **Topics** | `aks` · `argocd` · `azure` · `dapr` · `devops` · `kubernetes` |
@@ -991,7 +991,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [build(deps): bump the python group with 5 updates](https://github.com/mchittineni/bengaluru-traffic/commit/bfcb63b090e283050f40e4a65177a4f548718bb8) |
 | **Commit date** | `2026-12-01` |
 | **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-12-15` (just now) |
+| **Repo updated** | `2026-12-15` (15 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` · 🟨 `JavaScript` · 🌐 `HTML` · 🏗️ `HCL` |
 | **Topics** | `aws-lambda` · `bengaluru` · `machine-learning` · `openstreetmap` · `python` · `terraform` |
@@ -1087,7 +1087,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [chore(game): move by mchittineni [skip ci]](https://github.com/mchittineni/community-tic-tac-toe/commit/9bc677a7e6c8a349946596d1f605256e77e979da) |
 | **Commit date** | `2026-10-27` |
 | **Author** | `github-actions[bot]` |
-| **Repo updated** | `2026-12-15` (just now) |
+| **Repo updated** | `2026-12-15` (15 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` |
 | **Topics** | `game` · `github-actions` · `minimax` · `profile-readme` · `python` · `tic-tac-toe` |

@@ -1,25 +1,25 @@
 [
   {
     "repo": "ultimate-devops-guide",
-    "stars": 68,
+    "stars": 69,
     "forks": 33,
-    "issues": 5,
-    "lastUpdated": "2026-12-14T11:40:36Z",
+    "issues": 14,
+    "lastUpdated": "2026-12-15T18:03:31Z",
     "lastCommit": "08eec671ba6ed5b5eb5e4db55dd25adab9cad3e9"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
-    "stars": 33,
+    "stars": 35,
     "forks": 8,
-    "issues": 6,
-    "lastUpdated": "2026-12-10T12:08:20Z",
+    "issues": 14,
+    "lastUpdated": "2026-12-15T18:03:54Z",
     "lastCommit": "808367cc68284a7e9c74ee50df291c5a68876eed"
   },
   {
     "repo": "fde-from-scratch",
     "stars": 9,
-    "forks": 4,
-    "issues": 12,
+    "forks": 5,
+    "issues": 13,
     "lastUpdated": "2026-12-15T14:26:40Z",
     "lastCommit": "4adaf1391c7ee711605ede7e3ba843712098ff15"
   },
@@ -27,7 +27,7 @@
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
     "forks": 4,
-    "issues": 4,
+    "issues": 13,
     "lastUpdated": "2026-12-07T02:02:29Z",
     "lastCommit": "2f9d5b75f3b6fbb57dd2d1cba89436f76a7bf567"
   },
@@ -37,13 +37,13 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "bbadc818eb4ba0dc148afaeb504d94aae44ae0af"
+    "lastCommit": "2cd87c00970593fd0ae2cfae879ef4d661c67578"
   },
   {
     "repo": "india-village-finder",
     "stars": 3,
     "forks": 2,
-    "issues": 0,
+    "issues": 30,
     "lastUpdated": "2026-12-03T15:18:18Z",
     "lastCommit": "d1fc30ed38cc987e8abe1dfb0e8eef42ce84cd15"
   },
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "dfb11ce973766614248b348da3554e857836b503"
+    "lastCommit": "df457fdb47a3bf7157c8c0f55c787c0e3b46c8ff"
   },
   {
     "repo": "iacsecbench",
@@ -75,7 +75,7 @@
     "repo": "cloud-platform-skills",
     "stars": 2,
     "forks": 2,
-    "issues": 15,
+    "issues": 23,
     "lastUpdated": "2026-12-03T15:27:17Z",
     "lastCommit": "06921e3e1b051f3d11904cdd98f418606823e147"
   },
@@ -83,7 +83,7 @@
     "repo": "tf-arch-diagram-generator",
     "stars": 2,
     "forks": 3,
-    "issues": 14,
+    "issues": 22,
     "lastUpdated": "2026-11-04T09:21:43Z",
     "lastCommit": "ad22466998d1f67d7badc9956b6fd1108ec2316b"
   },
@@ -91,7 +91,7 @@
     "repo": "Terraform-Scripts",
     "stars": 2,
     "forks": 1,
-    "issues": 0,
+    "issues": 10,
     "lastUpdated": "2026-10-27T12:06:17Z",
     "lastCommit": "9f96205781ce8fedee8eda07be454f4704d0dc54"
   },
@@ -115,7 +115,7 @@
     "repo": "eks-terraform",
     "stars": 2,
     "forks": 1,
-    "issues": 0,
+    "issues": 24,
     "lastUpdated": "2026-10-27T11:58:58Z",
     "lastCommit": "987c049d505d3fd03a342710bbebf12f2604ce0f"
   },
@@ -123,7 +123,7 @@
     "repo": "sports-monitor",
     "stars": 2,
     "forks": 0,
-    "issues": 0,
+    "issues": 36,
     "lastUpdated": "2026-10-27T11:51:42Z",
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
@@ -131,7 +131,7 @@
     "repo": "certops",
     "stars": 1,
     "forks": 0,
-    "issues": 10,
+    "issues": 19,
     "lastUpdated": "2026-11-02T10:46:23Z",
     "lastCommit": "439145218d1fb2c9e39ee4decabc164c8c11de83"
   },
@@ -139,7 +139,7 @@
     "repo": "aws-platform-engineering-lab",
     "stars": 1,
     "forks": 0,
-    "issues": 20,
+    "issues": 29,
     "lastUpdated": "2026-11-08T02:42:41Z",
     "lastCommit": "3e9868cec9ba6547c9f23ce0cc78ce9235011d47"
   },
@@ -147,7 +147,7 @@
     "repo": "sprocketry",
     "stars": 1,
     "forks": 0,
-    "issues": 13,
+    "issues": 24,
     "lastUpdated": "2026-12-15T14:26:44Z",
     "lastCommit": "3f3bad51eef8d436da2ea4b8c13f09f97a3f2ad3"
   },
@@ -195,7 +195,7 @@
     "repo": "aks-terraform",
     "stars": 1,
     "forks": 0,
-    "issues": 0,
+    "issues": 25,
     "lastUpdated": "2026-10-27T12:05:27Z",
     "lastCommit": "ed04090305ce8c1f28ab928fb03c636390bbf7bc"
   },
@@ -219,7 +219,7 @@
     "repo": "gke-terraform",
     "stars": 1,
     "forks": 0,
-    "issues": 0,
+    "issues": 25,
     "lastUpdated": "2026-10-27T11:58:05Z",
     "lastCommit": "44449041ce4c781e08bda211bc968fe258881a7e"
   }
