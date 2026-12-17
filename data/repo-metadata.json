@@ -1,10 +1,10 @@
 [
   {
     "repo": "ultimate-devops-guide",
-    "stars": 69,
+    "stars": 70,
     "forks": 34,
     "issues": 12,
-    "lastUpdated": "2026-12-15T18:03:31Z",
+    "lastUpdated": "2026-12-17T09:11:20Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
@@ -17,19 +17,19 @@
   },
   {
     "repo": "fde-from-scratch",
-    "stars": 9,
-    "forks": 5,
+    "stars": 10,
+    "forks": 6,
     "issues": 11,
-    "lastUpdated": "2026-12-15T14:26:40Z",
+    "lastUpdated": "2026-12-17T13:52:20Z",
     "lastCommit": "a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba"
   },
   {
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
     "forks": 5,
-    "issues": 15,
+    "issues": 13,
     "lastUpdated": "2026-12-07T02:02:29Z",
-    "lastCommit": "740e0f8e7d0912a117c7b926af983f1152e23e93"
+    "lastCommit": "0430a6842d53d9d06612ed4735e6825ea85ca136"
   },
   {
     "repo": "mchittineni",
@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "00202193535e5cc039f7a66cdd0becdc6d7e00eb"
+    "lastCommit": "1d6358d9d72911b7ce62c8d4f868764056ebdeba"
   },
   {
     "repo": "india-village-finder",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "3831dbe555db3ef821c1e0d976f77599bb203195"
+    "lastCommit": "363c4676dd2d9dc3f008409117912466b9156843"
   },
   {
     "repo": "iacsecbench",
@@ -74,8 +74,8 @@
   {
     "repo": "cloud-platform-skills",
     "stars": 2,
-    "forks": 2,
-    "issues": 23,
+    "forks": 3,
+    "issues": 24,
     "lastUpdated": "2026-12-03T15:27:17Z",
     "lastCommit": "06921e3e1b051f3d11904cdd98f418606823e147"
   },
