@@ -6,7 +6,7 @@
 
 Every repository, star, commit, and CI result — refreshed automatically by GitHub Actions. 🤖
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--16%2020%3A54%20UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--17%2005%3A12%20UTC-blue?style=flat-square)
 ![Repositories](https://img.shields.io/badge/Repositories-28-6f42c1?style=flat-square)
 ![Stars](https://img.shields.io/badge/Stars-159-f1c40f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
@@ -29,7 +29,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **28** | **159** | **65** | **324** | **21** | **23/28** | **6** |
+| **28** | **159** | **66** | **325** | **21** | **23/28** | **6** |
 
 ## 🏆 Star leaderboard
 
@@ -319,8 +319,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 69 | 34 | 12 | ✅ pass | yesterday |
 | 🥈 | 🔥 [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 35 | 8 | 15 | ✅ pass | yesterday |
 | 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 9 | 5 | 11 | ✅ pass | yesterday |
-| 4 | ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 4 | 14 | ✅ pass | 1 week ago |
-| 5 | 🌱 [mchittineni](https://github.com/mchittineni/mchittineni) | 4 | 1 | 0 | ❌ fail | 1 month ago |
+| 4 | ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 5 | 15 | 🔄 running | 1 week ago |
+| 5 | 🌱 [mchittineni](https://github.com/mchittineni/mchittineni) | 4 | 1 | 0 | ✅ pass | 1 month ago |
 | 6 | ✨ [india-village-finder](https://github.com/mchittineni/india-village-finder) | 3 | 2 | 30 | ✅ pass | 1 week ago |
 | 7 | ✨ [repo-radar](https://github.com/mchittineni/repo-radar) | 2 | 0 | 0 | 🔄 running | 1 week ago |
 | 8 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 2 | 1 | 0 | ✅ pass | 1 month ago |
@@ -452,8 +452,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   <strong><a href="https://github.com/mchittineni/ultimate-platform-engineering-guide">Ultimate Platform Engineering Guide</a></strong>
   &nbsp;<sub><code>ultimate-platform-engineering-guide</code></sub> &nbsp;·&nbsp; <code>Flagship</code>
   &nbsp;·&nbsp; ⭐ 7
-  &nbsp;·&nbsp; 🍴 4
-  &nbsp;·&nbsp; CI ✅ pass
+  &nbsp;·&nbsp; 🍴 5
+  &nbsp;·&nbsp; CI 🔄 running
   <br><sub>136 platform engineering interview questions across 20 topics, plus a derived knowledge graph of the concepts they share.</sub>
 </summary>
 <br>
@@ -486,7 +486,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   &nbsp;<sub><code>mchittineni</code></sub> &nbsp;·&nbsp; <code>Profile</code>
   &nbsp;·&nbsp; ⭐ 4
   &nbsp;·&nbsp; 🍴 1
-  &nbsp;·&nbsp; CI ❌ fail
+  &nbsp;·&nbsp; CI ✅ pass
   <br><sub>GitHub profile README — an animated landing page for the account, refreshed by its own scheduled workflows.</sub>
 </summary>
 <br>
@@ -498,8 +498,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/2cd87c00970593fd0ae2cfae879ef4d661c67578) |
-| **Commit date** | `2026-12-16` |
+| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/00202193535e5cc039f7a66cdd0becdc6d7e00eb) |
+| **Commit date** | `2026-12-17` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-11-12` (1 month ago) |
 | **License** | `MIT License` |
@@ -564,7 +564,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/3b2e5c049de9f771359481099ab58b714065481c) |
+| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/3831dbe555db3ef821c1e0d976f77599bb203195) |
 | **Commit date** | `2026-12-16` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-12-03` (1 week ago) |

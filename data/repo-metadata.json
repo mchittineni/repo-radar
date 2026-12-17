@@ -26,8 +26,8 @@
   {
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
-    "forks": 4,
-    "issues": 14,
+    "forks": 5,
+    "issues": 15,
     "lastUpdated": "2026-12-07T02:02:29Z",
     "lastCommit": "740e0f8e7d0912a117c7b926af983f1152e23e93"
   },
@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "2cd87c00970593fd0ae2cfae879ef4d661c67578"
+    "lastCommit": "00202193535e5cc039f7a66cdd0becdc6d7e00eb"
   },
   {
     "repo": "india-village-finder",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "3b2e5c049de9f771359481099ab58b714065481c"
+    "lastCommit": "3831dbe555db3ef821c1e0d976f77599bb203195"
   },
   {
     "repo": "iacsecbench",
