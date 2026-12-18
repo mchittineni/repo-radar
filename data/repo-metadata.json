@@ -3,16 +3,16 @@
     "repo": "ultimate-devops-guide",
     "stars": 70,
     "forks": 34,
-    "issues": 12,
+    "issues": 13,
     "lastUpdated": "2026-12-17T09:11:20Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
-    "stars": 35,
+    "stars": 36,
     "forks": 8,
     "issues": 15,
-    "lastUpdated": "2026-12-15T18:03:54Z",
+    "lastUpdated": "2026-12-17T23:28:11Z",
     "lastCommit": "0a53ccbeb3bb602068eb07c312d0430698fea562"
   },
   {
@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "1d6358d9d72911b7ce62c8d4f868764056ebdeba"
+    "lastCommit": "7bb701d79db0a0cef068e69912ada3271847fbd6"
   },
   {
     "repo": "india-village-finder",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "363c4676dd2d9dc3f008409117912466b9156843"
+    "lastCommit": "f824e12e9e1ded0d17cbdb5c184bae0d3ba1ab70"
   },
   {
     "repo": "iacsecbench",
