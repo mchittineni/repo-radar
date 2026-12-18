@@ -1,6 +1,6 @@
 {
   "owner": "mchittineni",
-  "generated_at": "2026-12-18T04:39:20Z",
+  "generated_at": "2026-12-18T17:31:20Z",
   "repositories": [
     "ultimate-devops-guide",
     "ultimate-ai-engineering-guide",
@@ -8,17 +8,16 @@
     "ultimate-platform-engineering-guide",
     "mchittineni",
     "india-village-finder",
+    "cloud-platform-skills",
     "repo-radar",
     "iacsecbench",
     "uk-river-flow",
-    "cloud-platform-skills",
     "tf-arch-diagram-generator",
     "Terraform-Scripts",
     "ai-job-serve",
     "mchittineni-portfolio",
     "eks-terraform",
     "sports-monitor",
-    "edge-content-engine",
     "certops",
     "aws-platform-engineering-lab",
     "sprocketry",
@@ -29,6 +28,7 @@
     "aks-terraform",
     "blast-radius-check",
     "blast-radius-indexer",
-    "gke-terraform"
+    "gke-terraform",
+    "issue-radar"
   ]
 }

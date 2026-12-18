@@ -2,9 +2,9 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 70,
-    "forks": 34,
+    "forks": 35,
     "issues": 13,
-    "lastUpdated": "2026-12-17T09:11:20Z",
+    "lastUpdated": "2026-12-18T10:22:29Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
@@ -37,15 +37,23 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "7bb701d79db0a0cef068e69912ada3271847fbd6"
+    "lastCommit": "e71c24f00270f5b495d7a216dd3b636d0b5ee89c"
   },
   {
     "repo": "india-village-finder",
     "stars": 3,
     "forks": 2,
-    "issues": 30,
+    "issues": 26,
     "lastUpdated": "2026-12-03T15:18:18Z",
-    "lastCommit": "d1fc30ed38cc987e8abe1dfb0e8eef42ce84cd15"
+    "lastCommit": "3b48aa189a044fdac1ad00d319c8a6655b3db70c"
+  },
+  {
+    "repo": "cloud-platform-skills",
+    "stars": 2,
+    "forks": 3,
+    "issues": 16,
+    "lastUpdated": "2026-12-18T11:59:40Z",
+    "lastCommit": "ffdb695555de043b3945483d2b6064fc498af969"
   },
   {
     "repo": "repo-radar",
@@ -53,7 +61,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "f824e12e9e1ded0d17cbdb5c184bae0d3ba1ab70"
+    "lastCommit": "5db8ba3243335f08e185bb06701df7a5ca752aea"
   },
   {
     "repo": "iacsecbench",
@@ -70,14 +78,6 @@
     "issues": 5,
     "lastUpdated": "2026-12-03T15:29:23Z",
     "lastCommit": "526c7482a78229e9d39c14af8e38422332e2b7b5"
-  },
-  {
-    "repo": "cloud-platform-skills",
-    "stars": 2,
-    "forks": 3,
-    "issues": 24,
-    "lastUpdated": "2026-12-03T15:27:17Z",
-    "lastCommit": "06921e3e1b051f3d11904cdd98f418606823e147"
   },
   {
     "repo": "tf-arch-diagram-generator",
@@ -126,14 +126,6 @@
     "issues": 36,
     "lastUpdated": "2026-10-27T11:51:42Z",
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
-  },
-  {
-    "repo": "edge-content-engine",
-    "stars": 1,
-    "forks": 1,
-    "issues": 0,
-    "lastUpdated": "2026-10-27T12:00:22Z",
-    "lastCommit": "be347922a8309cd3beb23446effe4bef6114cc55"
   },
   {
     "repo": "certops",
@@ -222,5 +214,13 @@
     "issues": 25,
     "lastUpdated": "2026-10-27T11:58:05Z",
     "lastCommit": "44449041ce4c781e08bda211bc968fe258881a7e"
+  },
+  {
+    "repo": "issue-radar",
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-18T11:18:05Z",
+    "lastCommit": "34d1611109ff1f4e142a6522054b9ca3c6f0044c"
   }
 ]
