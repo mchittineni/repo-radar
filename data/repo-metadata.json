@@ -37,15 +37,31 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "e71c24f00270f5b495d7a216dd3b636d0b5ee89c"
+    "lastCommit": "bb1f33437484ad178d3dbcd287e2b1956c017022"
   },
   {
     "repo": "india-village-finder",
     "stars": 3,
     "forks": 2,
-    "issues": 26,
+    "issues": 25,
     "lastUpdated": "2026-12-03T15:18:18Z",
-    "lastCommit": "3b48aa189a044fdac1ad00d319c8a6655b3db70c"
+    "lastCommit": "4c9a9724356473fe5c62babd90d93981d806ae4e"
+  },
+  {
+    "repo": "iacsecbench",
+    "stars": 2,
+    "forks": 1,
+    "issues": 1,
+    "lastUpdated": "2026-11-04T10:41:08Z",
+    "lastCommit": "32cd3af74f25bc483cb339b44d7841df5098b190"
+  },
+  {
+    "repo": "repo-radar",
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:24:51Z",
+    "lastCommit": "ab684a2eaa4500b28e559310874c4803810e31f9"
   },
   {
     "repo": "cloud-platform-skills",
@@ -54,22 +70,6 @@
     "issues": 16,
     "lastUpdated": "2026-12-18T11:59:40Z",
     "lastCommit": "ffdb695555de043b3945483d2b6064fc498af969"
-  },
-  {
-    "repo": "repo-radar",
-    "stars": 2,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "5db8ba3243335f08e185bb06701df7a5ca752aea"
-  },
-  {
-    "repo": "iacsecbench",
-    "stars": 2,
-    "forks": 1,
-    "issues": 0,
-    "lastUpdated": "2026-11-04T10:41:08Z",
-    "lastCommit": "32cd3af74f25bc483cb339b44d7841df5098b190"
   },
   {
     "repo": "uk-river-flow",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "34d1611109ff1f4e142a6522054b9ca3c6f0044c"
+    "lastCommit": "a406de9779927e8f3e4d40b9296ad146e623fc84"
   }
 ]
