@@ -1,10 +1,10 @@
 [
   {
     "repo": "ultimate-devops-guide",
-    "stars": 71,
+    "stars": 72,
     "forks": 36,
     "issues": 14,
-    "lastUpdated": "2026-12-19T23:34:36Z",
+    "lastUpdated": "2026-12-20T06:28:26Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
@@ -43,7 +43,7 @@
     "repo": "india-village-finder",
     "stars": 3,
     "forks": 2,
-    "issues": 25,
+    "issues": 26,
     "lastUpdated": "2026-12-03T15:18:18Z",
     "lastCommit": "4c9a9724356473fe5c62babd90d93981d806ae4e"
   },
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "8f9397d5819e347fd0dc47ae488e8ab6b3b2ef9c"
+    "lastCommit": "11444ee17ce5d5a03c20f5cd1e492f40204df437"
   },
   {
     "repo": "iacsecbench",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "2fc00dc6d1ea75407013cccaef53fa548fb01f64"
+    "lastCommit": "0cd84c1c46186c577ecce2e0750f25a034aadb99"
   }
 ]
