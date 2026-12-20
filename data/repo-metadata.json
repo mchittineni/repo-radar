@@ -1,10 +1,10 @@
 [
   {
     "repo": "ultimate-devops-guide",
-    "stars": 70,
+    "stars": 71,
     "forks": 36,
     "issues": 14,
-    "lastUpdated": "2026-12-18T10:22:29Z",
+    "lastUpdated": "2026-12-19T23:34:36Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
@@ -17,10 +17,10 @@
   },
   {
     "repo": "fde-from-scratch",
-    "stars": 10,
+    "stars": 11,
     "forks": 7,
     "issues": 11,
-    "lastUpdated": "2026-12-17T13:52:20Z",
+    "lastUpdated": "2026-12-19T19:47:17Z",
     "lastCommit": "a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba"
   },
   {
@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "bb1f33437484ad178d3dbcd287e2b1956c017022"
+    "lastCommit": "d35e2c27f3f0f33c335b0419caa0e289e49c0e11"
   },
   {
     "repo": "india-village-finder",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "8860b2225fa54d26a7b2c57778548bbaae9d0cdf"
+    "lastCommit": "8f9397d5819e347fd0dc47ae488e8ab6b3b2ef9c"
   },
   {
     "repo": "iacsecbench",
@@ -128,20 +128,20 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "aws-platform-engineering-lab",
+    "stars": 1,
+    "forks": 0,
+    "issues": 32,
+    "lastUpdated": "2026-11-08T02:42:41Z",
+    "lastCommit": "3e9868cec9ba6547c9f23ce0cc78ce9235011d47"
+  },
+  {
     "repo": "certops",
     "stars": 1,
     "forks": 0,
     "issues": 19,
     "lastUpdated": "2026-11-02T10:46:23Z",
     "lastCommit": "439145218d1fb2c9e39ee4decabc164c8c11de83"
-  },
-  {
-    "repo": "aws-platform-engineering-lab",
-    "stars": 1,
-    "forks": 0,
-    "issues": 29,
-    "lastUpdated": "2026-11-08T02:42:41Z",
-    "lastCommit": "3e9868cec9ba6547c9f23ce0cc78ce9235011d47"
   },
   {
     "repo": "sprocketry",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "017c37252b4720ce46679c1336c52cf9ba4f8984"
+    "lastCommit": "2fc00dc6d1ea75407013cccaef53fa548fb01f64"
   }
 ]
