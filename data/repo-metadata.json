@@ -27,9 +27,9 @@
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
     "forks": 5,
-    "issues": 13,
+    "issues": 11,
     "lastUpdated": "2026-12-07T02:02:29Z",
-    "lastCommit": "0430a6842d53d9d06612ed4735e6825ea85ca136"
+    "lastCommit": "7021139d8e253296d9ae933997571a19534bb67e"
   },
   {
     "repo": "mchittineni",
@@ -37,15 +37,23 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "432447da28cb7f63b4d0176a253ed6cd00571721"
+    "lastCommit": "89bf2c6ea83c077c9f972fae91baa73bbd2b0ce6"
   },
   {
     "repo": "india-village-finder",
     "stars": 3,
-    "forks": 2,
-    "issues": 26,
-    "lastUpdated": "2026-12-03T15:18:18Z",
-    "lastCommit": "4c9a9724356473fe5c62babd90d93981d806ae4e"
+    "forks": 3,
+    "issues": 50,
+    "lastUpdated": "2026-12-21T16:20:01Z",
+    "lastCommit": "2b9e9d8f6f334a4a24ad2099191b8db521512636"
+  },
+  {
+    "repo": "cloud-platform-skills",
+    "stars": 2,
+    "forks": 3,
+    "issues": 20,
+    "lastUpdated": "2026-12-18T11:59:40Z",
+    "lastCommit": "ffdb695555de043b3945483d2b6064fc498af969"
   },
   {
     "repo": "repo-radar",
@@ -53,7 +61,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "1a98a51714b8cca6e923d39f658d538dd87dd566"
+    "lastCommit": "6971e26f8ab7d00ae3471890a609a33f74bf598f"
   },
   {
     "repo": "iacsecbench",
@@ -62,14 +70,6 @@
     "issues": 1,
     "lastUpdated": "2026-11-04T10:41:08Z",
     "lastCommit": "32cd3af74f25bc483cb339b44d7841df5098b190"
-  },
-  {
-    "repo": "cloud-platform-skills",
-    "stars": 2,
-    "forks": 3,
-    "issues": 16,
-    "lastUpdated": "2026-12-18T11:59:40Z",
-    "lastCommit": "ffdb695555de043b3945483d2b6064fc498af969"
   },
   {
     "repo": "uk-river-flow",
@@ -131,9 +131,9 @@
     "repo": "certops",
     "stars": 1,
     "forks": 0,
-    "issues": 20,
+    "issues": 19,
     "lastUpdated": "2026-11-02T10:46:23Z",
-    "lastCommit": "439145218d1fb2c9e39ee4decabc164c8c11de83"
+    "lastCommit": "5dbbb6a679d49f2bb56220ddd8401fd751d5d1fa"
   },
   {
     "repo": "aws-platform-engineering-lab",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "1c95878cff358720a908f50de9145437f82df560"
+    "lastCommit": "f776cab2726358317585c53132b3f3d3977b6dfa"
   }
 ]
