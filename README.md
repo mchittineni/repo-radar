@@ -6,7 +6,7 @@
 
 Every repository, star, commit, and CI result — refreshed automatically by GitHub Actions. 🤖
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--20%2017%3A02%20UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--21%2004%3A46%20UTC-blue?style=flat-square)
 ![Repositories](https://img.shields.io/badge/Repositories-28-6f42c1?style=flat-square)
 ![Stars](https://img.shields.io/badge/Stars-165-f1c40f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
@@ -29,7 +29,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **28** | **165** | **70** | **318** | **21** | **24/28** | **5** |
+| **28** | **165** | **70** | **319** | **21** | **24/28** | **5** |
 
 ## 🏆 Star leaderboard
 
@@ -43,11 +43,11 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 ## ⏱️ Freshly pushed
 
-- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · 10 hours ago · [ci: bump actions/setup-node](https://github.com/mchittineni/ultimate-devops-guide/commit/49c548b2cae20c3c889d1c497f79e4def57fe66b)
-- 🔥 **[fde-from-scratch](https://github.com/mchittineni/fde-from-scratch)** · 21 hours ago · [fix: map field-to-product practice and drop loop intervie...](https://github.com/mchittineni/fde-from-scratch/commit/a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba)
+- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · 22 hours ago · [ci: bump actions/setup-node](https://github.com/mchittineni/ultimate-devops-guide/commit/49c548b2cae20c3c889d1c497f79e4def57fe66b)
+- 🔥 **[fde-from-scratch](https://github.com/mchittineni/fde-from-scratch)** · yesterday · [fix: map field-to-product practice and drop loop intervie...](https://github.com/mchittineni/fde-from-scratch/commit/a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba)
 - 🔥 **[ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide)** · yesterday · [Merge pull request #28 from mchittineni/ci/27-pr-preview](https://github.com/mchittineni/ultimate-ai-engineering-guide/commit/0a53ccbeb3bb602068eb07c312d0430698fea562)
 - 🔥 **[cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills)** · 2 days ago · [docs(changelog): drop duplicate unreleased section](https://github.com/mchittineni/cloud-platform-skills/commit/ffdb695555de043b3945483d2b6064fc498af969)
-- 🔥 **[issue-radar](https://github.com/mchittineni/issue-radar)** · 2 days ago · [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/0cd84c1c46186c577ecce2e0750f25a034aadb99)
+- 🔥 **[issue-radar](https://github.com/mchittineni/issue-radar)** · 2 days ago · [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/1c95878cff358720a908f50de9145437f82df560)
 - ✨ **[bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic)** · 5 days ago · [build(deps): bump the python group with 5 updates](https://github.com/mchittineni/bengaluru-traffic/commit/bfcb63b090e283050f40e4a65177a4f548718bb8)
 
 ## 🧬 Language mix
@@ -61,7 +61,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 |------------|-----:|------:|---------|
 | 🌱 [certops](https://github.com/mchittineni/certops) | 47.6 MB | ⭐ 1 | 1 month ago |
 | 🌱 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 436.8 KB | ⭐ 3 | 2 weeks ago |
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 427.0 KB | ⭐ 11 | 21 hours ago |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 427.0 KB | ⭐ 11 | yesterday |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 382.3 KB | ⭐ 2 | 1 month ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 96.9 KB | ⭐ 2 | 2 weeks ago |
 | ✨ [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 25.9 KB | ⭐ 1 | 5 days ago |
@@ -81,11 +81,11 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [mutual-fund-analysis-tracker](https://github.com/mchittineni/mutual-fund-analysis-tracker) | 385.7 KB | ⭐ 1 | 1 month ago |
 | 🌱 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 231.4 KB | ⭐ 3 | 2 weeks ago |
 | 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 153.0 KB | ⭐ 2 | 2 days ago |
-| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 149.7 KB | ⭐ 72 | 10 hours ago |
+| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 149.7 KB | ⭐ 72 | 22 hours ago |
 | ✨ [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 100.3 KB | ⭐ 1 | 5 days ago |
 | 🔥 [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 89.7 KB | ⭐ 37 | yesterday |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 87.4 KB | ⭐ 2 | 2 weeks ago |
-| ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 87.1 KB | ⭐ 7 | 1 week ago |
+| ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 87.1 KB | ⭐ 7 | 2 weeks ago |
 | 🌱 [ai-job-serve](https://github.com/mchittineni/ai-job-serve) | 71.1 KB | ⭐ 2 | 1 month ago |
 | 🔥 [issue-radar](https://github.com/mchittineni/issue-radar) | 54.9 KB | ⭐ 0 | 2 days ago |
 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 52.0 KB | ⭐ 2 | 2 weeks ago |
@@ -135,7 +135,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 34.7 KB | ⭐ 3 | 2 weeks ago |
 | ✨ [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 10.5 KB | ⭐ 1 | 5 days ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 7.5 KB | ⭐ 2 | 2 weeks ago |
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 3.4 KB | ⭐ 11 | 21 hours ago |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 3.4 KB | ⭐ 11 | yesterday |
 | 🌱 [certops](https://github.com/mchittineni/certops) | 1.9 KB | ⭐ 1 | 1 month ago |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 1.1 KB | ⭐ 2 | 1 month ago |
 
@@ -146,7 +146,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 69.1 KB | ⭐ 11 | 21 hours ago |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 69.1 KB | ⭐ 11 | yesterday |
 | 🌱 [certops](https://github.com/mchittineni/certops) | 56.6 KB | ⭐ 1 | 1 month ago |
 | 🌱 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 29.7 KB | ⭐ 3 | 2 weeks ago |
 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 22.7 KB | ⭐ 1 | 5 days ago |
@@ -312,10 +312,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | # | Repository | ⭐ | 🍴 | 🐛 | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 72 | 36 | 14 | ✅ pass | 10 hours ago |
+| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 72 | 36 | 14 | ✅ pass | 22 hours ago |
 | 🥈 | 🔥 [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 37 | 8 | 15 | ✅ pass | yesterday |
-| 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 11 | 7 | 11 | ✅ pass | 21 hours ago |
-| 4 | ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 5 | 13 | ✅ pass | 1 week ago |
+| 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 11 | 7 | 11 | ✅ pass | yesterday |
+| 4 | ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 5 | 13 | ✅ pass | 2 weeks ago |
 | 5 | 🌱 [mchittineni](https://github.com/mchittineni/mchittineni) | 4 | 1 | 0 | ✅ pass | 1 month ago |
 | 6 | 🌱 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 3 | 2 | 26 | ✅ pass | 2 weeks ago |
 | 7 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 2 | 0 | 0 | 🔄 running | 2 weeks ago |
@@ -328,8 +328,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 14 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 2 | 0 | 0 | ✅ pass | 1 month ago |
 | 15 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 2 | 1 | 24 | ✅ pass | 1 month ago |
 | 16 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2 | 0 | 36 | ✅ pass | 1 month ago |
-| 17 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 1 | 0 | 32 | 🔄 running | 1 month ago |
-| 18 | 🌱 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 19 | ✅ pass | 1 month ago |
+| 17 | 🌱 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 20 | ✅ pass | 1 month ago |
+| 18 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 1 | 0 | 32 | 🔄 running | 1 month ago |
 | 19 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 1 | 0 | 24 | ❌ fail | 5 days ago |
 | 20 | ✨ [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 1 | 0 | 0 | ✅ pass | 5 days ago |
 | 21 | 🌱 [homebrew-tap](https://github.com/mchittineni/homebrew-tap) | 1 | 0 | 0 | ✅ pass | 1 month ago |
@@ -366,7 +366,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [ci: bump actions/setup-node](https://github.com/mchittineni/ultimate-devops-guide/commit/49c548b2cae20c3c889d1c497f79e4def57fe66b) |
 | **Commit date** | `2026-12-16` |
 | **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-12-20` (10 hours ago) |
+| **Repo updated** | `2026-12-20` (22 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` |
 | **Topics** | `aws` · `azure` · `cicd` · `cloud-engineering` · `devops` · `devops-interview-questions` |
@@ -432,7 +432,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [fix: map field-to-product practice and drop loop interview keyword](https://github.com/mchittineni/fde-from-scratch/commit/a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba) |
 | **Commit date** | `2026-12-16` |
 | **Author** | `Beehtrix` |
-| **Repo updated** | `2026-12-19` (21 hours ago) |
+| **Repo updated** | `2026-12-19` (yesterday) |
 | **License** | `MIT License` |
 | **Languages** | 🟨 `JavaScript` · 🎨 `CSS` · 🌐 `HTML` |
 | **Topics** | `applied-ai` · `career-development` · `data-engineering` · `education` · `fde` · `field-engineering` |
@@ -464,7 +464,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [docs: quote the Ready JSONPath in the PostgresInstance CRD example](https://github.com/mchittineni/ultimate-platform-engineering-guide/commit/0430a6842d53d9d06612ed4735e6825ea85ca136) |
 | **Commit date** | `2026-12-17` |
 | **Author** | `limeefun` |
-| **Repo updated** | `2026-12-07` (1 week ago) |
+| **Repo updated** | `2026-12-07` (2 weeks ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` |
 | **Topics** | `argocd` · `aws` · `azure` · `backstage` · `crossplane` · `developer-experience` |
@@ -494,8 +494,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/d35e2c27f3f0f33c335b0419caa0e289e49c0e11) |
-| **Commit date** | `2026-12-20` |
+| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/432447da28cb7f63b4d0176a253ed6cd00571721) |
+| **Commit date** | `2026-12-21` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-11-12` (1 month ago) |
 | **License** | `MIT License` |
@@ -560,7 +560,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/11444ee17ce5d5a03c20f5cd1e492f40204df437) |
+| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/1a98a51714b8cca6e923d39f658d538dd87dd566) |
 | **Commit date** | `2026-12-20` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-12-03` (2 weeks ago) |
@@ -868,38 +868,6 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 </details>
 
-<!-- repo:aws-platform-engineering-lab -->
-<details>
-<summary>
-  🌱
-  <strong><a href="https://github.com/mchittineni/aws-platform-engineering-lab">aws-platform-engineering-lab</a></strong>
-  &nbsp;<sub><code>aws-platform-engineering-lab</code></sub>
-  &nbsp;·&nbsp; ⭐ 1
-  &nbsp;·&nbsp; 🍴 0
-  &nbsp;·&nbsp; CI 🔄 running
-  <br><sub>A production-shaped AWS platform built entirely as code: EKS across three AZs, GitOps delivery, an enforced account security baseline, and…</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/mchittineni/aws-platform-engineering-lab?style=flat-square)
-![Forks](https://img.shields.io/github/forks/mchittineni/aws-platform-engineering-lab?style=flat-square)
-![Issues](https://img.shields.io/github/issues/mchittineni/aws-platform-engineering-lab?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/mchittineni/aws-platform-engineering-lab?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [ci: bump github/codeql-action/upload-sarif](https://github.com/mchittineni/aws-platform-engineering-lab/commit/3e9868cec9ba6547c9f23ce0cc78ce9235011d47) |
-| **Commit date** | `2026-12-13` |
-| **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-11-08` (1 month ago) |
-| **License** | `MIT License` |
-| **Languages** | 🏗️ `HCL` · 🔨 `Makefile` |
-| **Topics** | _None_ |
-
-<a href="https://github.com/mchittineni/aws-platform-engineering-lab">Open repository →</a>
-
-</details>
-
 <!-- repo:certops -->
 <details>
 <summary>
@@ -929,6 +897,38 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Topics** | `aws` · `aws-solutions-architect` · `azure` · `azure-administrator` · `certifications` · `cka` |
 
 <a href="https://github.com/mchittineni/certops">Open repository →</a>
+
+</details>
+
+<!-- repo:aws-platform-engineering-lab -->
+<details>
+<summary>
+  🌱
+  <strong><a href="https://github.com/mchittineni/aws-platform-engineering-lab">aws-platform-engineering-lab</a></strong>
+  &nbsp;<sub><code>aws-platform-engineering-lab</code></sub>
+  &nbsp;·&nbsp; ⭐ 1
+  &nbsp;·&nbsp; 🍴 0
+  &nbsp;·&nbsp; CI 🔄 running
+  <br><sub>A production-shaped AWS platform built entirely as code: EKS across three AZs, GitOps delivery, an enforced account security baseline, and…</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/mchittineni/aws-platform-engineering-lab?style=flat-square)
+![Forks](https://img.shields.io/github/forks/mchittineni/aws-platform-engineering-lab?style=flat-square)
+![Issues](https://img.shields.io/github/issues/mchittineni/aws-platform-engineering-lab?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/mchittineni/aws-platform-engineering-lab?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [ci: bump github/codeql-action/upload-sarif](https://github.com/mchittineni/aws-platform-engineering-lab/commit/3e9868cec9ba6547c9f23ce0cc78ce9235011d47) |
+| **Commit date** | `2026-12-13` |
+| **Author** | `dependabot[bot]` |
+| **Repo updated** | `2026-11-08` (1 month ago) |
+| **License** | `MIT License` |
+| **Languages** | 🏗️ `HCL` · 🔨 `Makefile` |
+| **Topics** | _None_ |
+
+<a href="https://github.com/mchittineni/aws-platform-engineering-lab">Open repository →</a>
 
 </details>
 
@@ -1243,7 +1243,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/0cd84c1c46186c577ecce2e0750f25a034aadb99) |
+| **Latest commit** | [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/1c95878cff358720a908f50de9145437f82df560) |
 | **Commit date** | `2026-12-20` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-12-18` (2 days ago) |

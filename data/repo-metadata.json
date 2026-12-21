@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "d35e2c27f3f0f33c335b0419caa0e289e49c0e11"
+    "lastCommit": "432447da28cb7f63b4d0176a253ed6cd00571721"
   },
   {
     "repo": "india-village-finder",
@@ -53,7 +53,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "11444ee17ce5d5a03c20f5cd1e492f40204df437"
+    "lastCommit": "1a98a51714b8cca6e923d39f658d538dd87dd566"
   },
   {
     "repo": "iacsecbench",
@@ -128,20 +128,20 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "certops",
+    "stars": 1,
+    "forks": 0,
+    "issues": 20,
+    "lastUpdated": "2026-11-02T10:46:23Z",
+    "lastCommit": "439145218d1fb2c9e39ee4decabc164c8c11de83"
+  },
+  {
     "repo": "aws-platform-engineering-lab",
     "stars": 1,
     "forks": 0,
     "issues": 32,
     "lastUpdated": "2026-11-08T02:42:41Z",
     "lastCommit": "3e9868cec9ba6547c9f23ce0cc78ce9235011d47"
-  },
-  {
-    "repo": "certops",
-    "stars": 1,
-    "forks": 0,
-    "issues": 19,
-    "lastUpdated": "2026-11-02T10:46:23Z",
-    "lastCommit": "439145218d1fb2c9e39ee4decabc164c8c11de83"
   },
   {
     "repo": "sprocketry",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "0cd84c1c46186c577ecce2e0750f25a034aadb99"
+    "lastCommit": "1c95878cff358720a908f50de9145437f82df560"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "owner": "mchittineni",
-  "generated_at": "2026-12-20T17:01:19Z",
+  "generated_at": "2026-12-21T04:45:53Z",
   "repositories": [
     "ultimate-devops-guide",
     "ultimate-ai-engineering-guide",
@@ -18,8 +18,8 @@
     "mchittineni-portfolio",
     "eks-terraform",
     "sports-monitor",
-    "aws-platform-engineering-lab",
     "certops",
+    "aws-platform-engineering-lab",
     "sprocketry",
     "bengaluru-traffic",
     "homebrew-tap",
