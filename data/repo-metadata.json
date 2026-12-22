@@ -2,7 +2,7 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 72,
-    "forks": 36,
+    "forks": 37,
     "issues": 14,
     "lastUpdated": "2026-12-20T06:28:26Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
@@ -29,7 +29,7 @@
     "forks": 5,
     "issues": 11,
     "lastUpdated": "2026-12-07T02:02:29Z",
-    "lastCommit": "7021139d8e253296d9ae933997571a19534bb67e"
+    "lastCommit": "52deafc8e1fe119eb2a8916ebf68e1849d574895"
   },
   {
     "repo": "mchittineni",
@@ -48,20 +48,20 @@
     "lastCommit": "eb760178f121c25ec25eeb751311e6fdb7cb0273"
   },
   {
+    "repo": "repo-radar",
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:24:51Z",
+    "lastCommit": "7b271185e3c0391904f2aff2a51c6e6f76655dd6"
+  },
+  {
     "repo": "cloud-platform-skills",
     "stars": 2,
     "forks": 3,
     "issues": 16,
     "lastUpdated": "2026-12-18T11:59:40Z",
     "lastCommit": "87f75ca24dfaab01c2e85c57c3e9e807eece4c97"
-  },
-  {
-    "repo": "repo-radar",
-    "stars": 2,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "a83f6eb50568520b6292d05a847774bdda48b04e"
   },
   {
     "repo": "iacsecbench",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "be702e6775f62fbf371d66ac002012fe92e5d58b"
+    "lastCommit": "09612676c8ce7c911fbaec5f5bc4d35d6d847205"
   }
 ]
