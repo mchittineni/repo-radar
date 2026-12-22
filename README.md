@@ -6,7 +6,7 @@
 
 Every repository, star, commit, and CI result — refreshed automatically by GitHub Actions. 🤖
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--21%2020%3A56%20UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--22%2006%3A00%20UTC-blue?style=flat-square)
 ![Repositories](https://img.shields.io/badge/Repositories-28-6f42c1?style=flat-square)
 ![Stars](https://img.shields.io/badge/Stars-165-f1c40f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
@@ -29,7 +29,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **28** | **165** | **71** | **344** | **21** | **21/28** | **4** |
+| **28** | **165** | **71** | **339** | **21** | **22/28** | **4** |
 
 ## 🏆 Star leaderboard
 
@@ -43,12 +43,12 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 ## ⏱️ Freshly pushed
 
-- 🔥 **[india-village-finder](https://github.com/mchittineni/india-village-finder)** · 4 hours ago · [docs(changelog): add Rabi 2026-27 farm inputs fix](https://github.com/mchittineni/india-village-finder/commit/2b9e9d8f6f334a4a24ad2099191b8db521512636)
+- 🔥 **[india-village-finder](https://github.com/mchittineni/india-village-finder)** · 13 hours ago · [chore(data): refresh LGD village data](https://github.com/mchittineni/india-village-finder/commit/eb760178f121c25ec25eeb751311e6fdb7cb0273)
 - 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · yesterday · [ci: bump actions/setup-node](https://github.com/mchittineni/ultimate-devops-guide/commit/49c548b2cae20c3c889d1c497f79e4def57fe66b)
 - 🔥 **[fde-from-scratch](https://github.com/mchittineni/fde-from-scratch)** · 2 days ago · [fix: map field-to-product practice and drop loop intervie...](https://github.com/mchittineni/fde-from-scratch/commit/a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba)
 - 🔥 **[ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide)** · 2 days ago · [Merge pull request #28 from mchittineni/ci/27-pr-preview](https://github.com/mchittineni/ultimate-ai-engineering-guide/commit/0a53ccbeb3bb602068eb07c312d0430698fea562)
-- ✨ **[cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills)** · 3 days ago · [docs(changelog): drop duplicate unreleased section](https://github.com/mchittineni/cloud-platform-skills/commit/ffdb695555de043b3945483d2b6064fc498af969)
-- ✨ **[issue-radar](https://github.com/mchittineni/issue-radar)** · 3 days ago · [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/f776cab2726358317585c53132b3f3d3977b6dfa)
+- ✨ **[cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills)** · 3 days ago · [chore(deps-dev): bump the lint-toolchain group with 2 upd...](https://github.com/mchittineni/cloud-platform-skills/commit/87f75ca24dfaab01c2e85c57c3e9e807eece4c97)
+- ✨ **[issue-radar](https://github.com/mchittineni/issue-radar)** · 3 days ago · [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/be702e6775f62fbf371d66ac002012fe92e5d58b)
 
 ## 🧬 Language mix
 
@@ -60,7 +60,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
 | 🌱 [certops](https://github.com/mchittineni/certops) | 47.6 MB | ⭐ 1 | 1 month ago |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 436.8 KB | ⭐ 3 | 4 hours ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 436.8 KB | ⭐ 3 | 13 hours ago |
 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 427.0 KB | ⭐ 11 | 2 days ago |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 382.3 KB | ⭐ 2 | 1 month ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 96.9 KB | ⭐ 2 | 2 weeks ago |
@@ -79,12 +79,12 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 |------------|-----:|------:|---------|
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 433.2 KB | ⭐ 2 | 1 month ago |
 | 🌱 [mutual-fund-analysis-tracker](https://github.com/mchittineni/mutual-fund-analysis-tracker) | 385.7 KB | ⭐ 1 | 1 month ago |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 247.1 KB | ⭐ 3 | 4 hours ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 247.1 KB | ⭐ 3 | 13 hours ago |
 | ✨ [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 153.0 KB | ⭐ 2 | 3 days ago |
 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 149.7 KB | ⭐ 72 | yesterday |
 | ✨ [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 100.3 KB | ⭐ 1 | 6 days ago |
 | 🔥 [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 89.7 KB | ⭐ 37 | 2 days ago |
-| ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 89.2 KB | ⭐ 7 | 2 weeks ago |
+| 🌱 [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 89.2 KB | ⭐ 7 | 2 weeks ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 87.4 KB | ⭐ 2 | 2 weeks ago |
 | 🌱 [ai-job-serve](https://github.com/mchittineni/ai-job-serve) | 71.1 KB | ⭐ 2 | 1 month ago |
 | ✨ [issue-radar](https://github.com/mchittineni/issue-radar) | 54.9 KB | ⭐ 0 | 3 days ago |
@@ -132,7 +132,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 186.7 KB | ⭐ 2 | 1 month ago |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 34.7 KB | ⭐ 3 | 4 hours ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 34.7 KB | ⭐ 3 | 13 hours ago |
 | ✨ [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 10.5 KB | ⭐ 1 | 6 days ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 7.5 KB | ⭐ 2 | 2 weeks ago |
 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 3.4 KB | ⭐ 11 | 2 days ago |
@@ -148,7 +148,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 |------------|-----:|------:|---------|
 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 69.1 KB | ⭐ 11 | 2 days ago |
 | 🌱 [certops](https://github.com/mchittineni/certops) | 56.6 KB | ⭐ 1 | 1 month ago |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 29.7 KB | ⭐ 3 | 4 hours ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 29.7 KB | ⭐ 3 | 13 hours ago |
 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 22.7 KB | ⭐ 1 | 6 days ago |
 | 🌱 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 18.2 KB | ⭐ 2 | 1 month ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 15.2 KB | ⭐ 2 | 2 weeks ago |
@@ -315,10 +315,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 72 | 36 | 14 | ✅ pass | yesterday |
 | 🥈 | 🔥 [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 37 | 8 | 15 | ✅ pass | 2 days ago |
 | 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 11 | 7 | 11 | ❌ fail | 2 days ago |
-| 4 | ✨ [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 5 | 11 | ✅ pass | 2 weeks ago |
+| 4 | 🌱 [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 5 | 11 | ✅ pass | 2 weeks ago |
 | 5 | 🌱 [mchittineni](https://github.com/mchittineni/mchittineni) | 4 | 1 | 0 | ✅ pass | 1 month ago |
-| 6 | 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 3 | 3 | 50 | 🔄 running | 4 hours ago |
-| 7 | ✨ [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 2 | 3 | 20 | ✅ pass | 3 days ago |
+| 6 | 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 3 | 3 | 49 | ✅ pass | 13 hours ago |
+| 7 | ✨ [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 2 | 3 | 16 | ✅ pass | 3 days ago |
 | 8 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 2 | 0 | 0 | 🔄 running | 2 weeks ago |
 | 9 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 2 | 1 | 1 | ✅ pass | 1 month ago |
 | 10 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 2 | 0 | 5 | ✅ pass | 2 weeks ago |
@@ -444,7 +444,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 <!-- repo:ultimate-platform-engineering-guide -->
 <details>
 <summary>
-  ✨
+  🌱
   <strong><a href="https://github.com/mchittineni/ultimate-platform-engineering-guide">Ultimate Platform Engineering Guide</a></strong>
   &nbsp;<sub><code>ultimate-platform-engineering-guide</code></sub> &nbsp;·&nbsp; <code>Flagship</code>
   &nbsp;·&nbsp; ⭐ 7
@@ -494,8 +494,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/89bf2c6ea83c077c9f972fae91baa73bbd2b0ce6) |
-| **Commit date** | `2026-12-21` |
+| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/c0b8c51a634d4abe4ebeeab8eaeb554f9e637567) |
+| **Commit date** | `2026-12-22` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-11-12` (1 month ago) |
 | **License** | `MIT License` |
@@ -515,7 +515,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   &nbsp;<sub><code>india-village-finder</code></sub> &nbsp;·&nbsp; <code>Active build</code>
   &nbsp;·&nbsp; ⭐ 3
   &nbsp;·&nbsp; 🍴 3
-  &nbsp;·&nbsp; CI 🔄 running
+  &nbsp;·&nbsp; CI ✅ pass
   <br><sub>Interactive maps and search across Indian villages, joining LGD administrative hierarchies with live market prices, farm schemes, and soil profiles.</sub>
 </summary>
 <br>
@@ -527,10 +527,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [docs(changelog): add Rabi 2026-27 farm inputs fix](https://github.com/mchittineni/india-village-finder/commit/2b9e9d8f6f334a4a24ad2099191b8db521512636) |
+| **Latest commit** | [chore(data): refresh LGD village data](https://github.com/mchittineni/india-village-finder/commit/eb760178f121c25ec25eeb751311e6fdb7cb0273) |
 | **Commit date** | `2026-12-21` |
 | **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-21` (4 hours ago) |
+| **Repo updated** | `2026-12-21` (13 hours ago) |
 | **License** | `Other` |
 | **Languages** | 🟨 `JavaScript` · 🐍 `Python` · 🌐 `HTML` · 🎨 `CSS` |
 | **Topics** | `awesome-gis` · `awesome-india` · `awesome-opendata` · `awesome-public-datasets` · `gis` · `hindi` |
@@ -560,9 +560,9 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [docs(changelog): drop duplicate unreleased section](https://github.com/mchittineni/cloud-platform-skills/commit/ffdb695555de043b3945483d2b6064fc498af969) |
-| **Commit date** | `2026-12-18` |
-| **Author** | `mchittineni` |
+| **Latest commit** | [chore(deps-dev): bump the lint-toolchain group with 2 updates](https://github.com/mchittineni/cloud-platform-skills/commit/87f75ca24dfaab01c2e85c57c3e9e807eece4c97) |
+| **Commit date** | `2026-12-21` |
+| **Author** | `dependabot[bot]` |
 | **Repo updated** | `2026-12-18` (3 days ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` · 🔨 `Makefile` · 🐚 `Shell` |
@@ -593,7 +593,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/6971e26f8ab7d00ae3471890a609a33f74bf598f) |
+| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/a83f6eb50568520b6292d05a847774bdda48b04e) |
 | **Commit date** | `2026-12-21` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-12-03` (2 weeks ago) |
@@ -1243,7 +1243,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/f776cab2726358317585c53132b3f3d3977b6dfa) |
+| **Latest commit** | [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/be702e6775f62fbf371d66ac002012fe92e5d58b) |
 | **Commit date** | `2026-12-21` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-12-18` (3 days ago) |

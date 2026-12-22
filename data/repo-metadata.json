@@ -37,23 +37,23 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "89bf2c6ea83c077c9f972fae91baa73bbd2b0ce6"
+    "lastCommit": "c0b8c51a634d4abe4ebeeab8eaeb554f9e637567"
   },
   {
     "repo": "india-village-finder",
     "stars": 3,
     "forks": 3,
-    "issues": 50,
+    "issues": 49,
     "lastUpdated": "2026-12-21T16:20:01Z",
-    "lastCommit": "2b9e9d8f6f334a4a24ad2099191b8db521512636"
+    "lastCommit": "eb760178f121c25ec25eeb751311e6fdb7cb0273"
   },
   {
     "repo": "cloud-platform-skills",
     "stars": 2,
     "forks": 3,
-    "issues": 20,
+    "issues": 16,
     "lastUpdated": "2026-12-18T11:59:40Z",
-    "lastCommit": "ffdb695555de043b3945483d2b6064fc498af969"
+    "lastCommit": "87f75ca24dfaab01c2e85c57c3e9e807eece4c97"
   },
   {
     "repo": "repo-radar",
@@ -61,7 +61,7 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "6971e26f8ab7d00ae3471890a609a33f74bf598f"
+    "lastCommit": "a83f6eb50568520b6292d05a847774bdda48b04e"
   },
   {
     "repo": "iacsecbench",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "f776cab2726358317585c53132b3f3d3977b6dfa"
+    "lastCommit": "be702e6775f62fbf371d66ac002012fe92e5d58b"
   }
 ]
