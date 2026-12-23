@@ -1,10 +1,10 @@
 [
   {
     "repo": "ultimate-devops-guide",
-    "stars": 72,
-    "forks": 38,
-    "issues": 24,
-    "lastUpdated": "2026-12-23T00:05:42Z",
+    "stars": 73,
+    "forks": 39,
+    "issues": 25,
+    "lastUpdated": "2026-12-23T18:22:04Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
@@ -19,9 +19,9 @@
     "repo": "fde-from-scratch",
     "stars": 11,
     "forks": 8,
-    "issues": 23,
-    "lastUpdated": "2026-12-22T23:52:01Z",
-    "lastCommit": "a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba"
+    "issues": 21,
+    "lastUpdated": "2026-12-23T10:29:32Z",
+    "lastCommit": "f52b126362b32afb76729131e187f866aae5ec41"
   },
   {
     "repo": "ultimate-platform-engineering-guide",
@@ -42,10 +42,10 @@
   {
     "repo": "india-village-finder",
     "stars": 3,
-    "forks": 5,
-    "issues": 77,
-    "lastUpdated": "2026-12-22T23:26:02Z",
-    "lastCommit": "eb760178f121c25ec25eeb751311e6fdb7cb0273"
+    "forks": 6,
+    "issues": 79,
+    "lastUpdated": "2026-12-23T10:34:09Z",
+    "lastCommit": "0a7a10de56f5f59da8691e26ddd352835b89e8b6"
   },
   {
     "repo": "repo-radar",
@@ -53,12 +53,12 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "64fbc587d2d856f383ce36bd12f414868078f321"
+    "lastCommit": "abbd334363799181421e172e33a8a36a3597b6e7"
   },
   {
     "repo": "cloud-platform-skills",
     "stars": 2,
-    "forks": 4,
+    "forks": 5,
     "issues": 26,
     "lastUpdated": "2026-12-23T00:01:42Z",
     "lastCommit": "87f75ca24dfaab01c2e85c57c3e9e807eece4c97"
@@ -128,6 +128,14 @@
     "lastCommit": "e1fc8361de849ca690219b691ecd63e1a49a7fc0"
   },
   {
+    "repo": "bengaluru-traffic",
+    "stars": 1,
+    "forks": 9,
+    "issues": 20,
+    "lastUpdated": "2026-12-23T10:38:09Z",
+    "lastCommit": "3a494574a93cb59701d5827781e80ba2a316b71e"
+  },
+  {
     "repo": "certops",
     "stars": 1,
     "forks": 0,
@@ -150,14 +158,6 @@
     "issues": 24,
     "lastUpdated": "2026-12-15T14:26:44Z",
     "lastCommit": "3f3bad51eef8d436da2ea4b8c13f09f97a3f2ad3"
-  },
-  {
-    "repo": "bengaluru-traffic",
-    "stars": 1,
-    "forks": 5,
-    "issues": 20,
-    "lastUpdated": "2026-12-23T00:05:34Z",
-    "lastCommit": "bfcb63b090e283050f40e4a65177a4f548718bb8"
   },
   {
     "repo": "homebrew-tap",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "15107705c15de35a6a18a47905042d03713e01f4"
+    "lastCommit": "677f2586fcbd99e3e7a65ade121906a33df50a3f"
   }
 ]
