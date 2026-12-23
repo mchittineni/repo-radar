@@ -2,32 +2,32 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 72,
-    "forks": 37,
-    "issues": 14,
-    "lastUpdated": "2026-12-20T06:28:26Z",
+    "forks": 38,
+    "issues": 24,
+    "lastUpdated": "2026-12-23T00:05:42Z",
     "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
     "stars": 37,
     "forks": 8,
-    "issues": 15,
+    "issues": 22,
     "lastUpdated": "2026-12-19T16:25:24Z",
-    "lastCommit": "0a53ccbeb3bb602068eb07c312d0430698fea562"
+    "lastCommit": "b6fc1be5e56d918a08be0e67d50b712e12ebdf98"
   },
   {
     "repo": "fde-from-scratch",
     "stars": 11,
-    "forks": 7,
-    "issues": 11,
-    "lastUpdated": "2026-12-19T19:47:17Z",
+    "forks": 8,
+    "issues": 23,
+    "lastUpdated": "2026-12-22T23:52:01Z",
     "lastCommit": "a8ed53d17a977d7b9d4e89ff1ea8921cc8a6a9ba"
   },
   {
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
     "forks": 5,
-    "issues": 11,
+    "issues": 20,
     "lastUpdated": "2026-12-07T02:02:29Z",
     "lastCommit": "52deafc8e1fe119eb2a8916ebf68e1849d574895"
   },
@@ -37,14 +37,14 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "c0b8c51a634d4abe4ebeeab8eaeb554f9e637567"
+    "lastCommit": "232e700644aa468ad7afc8fc775bb83879310869"
   },
   {
     "repo": "india-village-finder",
     "stars": 3,
-    "forks": 3,
-    "issues": 49,
-    "lastUpdated": "2026-12-21T16:20:01Z",
+    "forks": 5,
+    "issues": 77,
+    "lastUpdated": "2026-12-22T23:26:02Z",
     "lastCommit": "eb760178f121c25ec25eeb751311e6fdb7cb0273"
   },
   {
@@ -53,14 +53,14 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "7b271185e3c0391904f2aff2a51c6e6f76655dd6"
+    "lastCommit": "64fbc587d2d856f383ce36bd12f414868078f321"
   },
   {
     "repo": "cloud-platform-skills",
     "stars": 2,
-    "forks": 3,
-    "issues": 16,
-    "lastUpdated": "2026-12-18T11:59:40Z",
+    "forks": 4,
+    "issues": 26,
+    "lastUpdated": "2026-12-23T00:01:42Z",
     "lastCommit": "87f75ca24dfaab01c2e85c57c3e9e807eece4c97"
   },
   {
@@ -83,8 +83,8 @@
     "repo": "tf-arch-diagram-generator",
     "stars": 2,
     "forks": 3,
-    "issues": 22,
-    "lastUpdated": "2026-11-04T09:21:43Z",
+    "issues": 32,
+    "lastUpdated": "2026-12-22T23:48:14Z",
     "lastCommit": "ad22466998d1f67d7badc9956b6fd1108ec2316b"
   },
   {
@@ -131,8 +131,8 @@
     "repo": "certops",
     "stars": 1,
     "forks": 0,
-    "issues": 19,
-    "lastUpdated": "2026-11-02T10:46:23Z",
+    "issues": 31,
+    "lastUpdated": "2026-12-23T00:04:01Z",
     "lastCommit": "5dbbb6a679d49f2bb56220ddd8401fd751d5d1fa"
   },
   {
@@ -154,9 +154,9 @@
   {
     "repo": "bengaluru-traffic",
     "stars": 1,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-15T14:27:00Z",
+    "forks": 5,
+    "issues": 20,
+    "lastUpdated": "2026-12-23T00:05:34Z",
     "lastCommit": "bfcb63b090e283050f40e4a65177a4f548718bb8"
   },
   {
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "09612676c8ce7c911fbaec5f5bc4d35d6d847205"
+    "lastCommit": "15107705c15de35a6a18a47905042d03713e01f4"
   }
 ]
