@@ -3,9 +3,9 @@
     "repo": "ultimate-devops-guide",
     "stars": 73,
     "forks": 39,
-    "issues": 25,
-    "lastUpdated": "2026-12-23T18:22:04Z",
-    "lastCommit": "49c548b2cae20c3c889d1c497f79e4def57fe66b"
+    "issues": 23,
+    "lastUpdated": "2026-12-23T20:31:32Z",
+    "lastCommit": "c6ea25c7979bda3e68ca15e44a3b80ab0b678a0a"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
@@ -37,15 +37,15 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "232e700644aa468ad7afc8fc775bb83879310869"
+    "lastCommit": "abc3a7d7868899370b0c2af522cab6230ff1c785"
   },
   {
     "repo": "india-village-finder",
-    "stars": 3,
+    "stars": 4,
     "forks": 6,
-    "issues": 79,
-    "lastUpdated": "2026-12-23T10:34:09Z",
-    "lastCommit": "0a7a10de56f5f59da8691e26ddd352835b89e8b6"
+    "issues": 77,
+    "lastUpdated": "2026-12-24T01:23:44Z",
+    "lastCommit": "1075a715c047276220726b54aafcfe0aa7976016"
   },
   {
     "repo": "repo-radar",
@@ -53,13 +53,13 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "abbd334363799181421e172e33a8a36a3597b6e7"
+    "lastCommit": "a018ef526de03b01591cac8c41b9800165f6a334"
   },
   {
     "repo": "cloud-platform-skills",
     "stars": 2,
     "forks": 5,
-    "issues": 26,
+    "issues": 32,
     "lastUpdated": "2026-12-23T00:01:42Z",
     "lastCommit": "87f75ca24dfaab01c2e85c57c3e9e807eece4c97"
   },
@@ -132,8 +132,8 @@
     "stars": 1,
     "forks": 9,
     "issues": 20,
-    "lastUpdated": "2026-12-23T10:38:09Z",
-    "lastCommit": "3a494574a93cb59701d5827781e80ba2a316b71e"
+    "lastUpdated": "2026-12-23T20:36:49Z",
+    "lastCommit": "ff2b71cfa6247969e5dc9f82b87180d0553cffd9"
   },
   {
     "repo": "certops",
@@ -221,6 +221,6 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "677f2586fcbd99e3e7a65ade121906a33df50a3f"
+    "lastCommit": "8e21fc2d92dc1f112ec3304f110702fe78ad136e"
   }
 ]
