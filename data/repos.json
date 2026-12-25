@@ -1,6 +1,6 @@
 {
   "owner": "mchittineni",
-  "generated_at": "2026-12-25T05:13:10Z",
+  "generated_at": "2026-12-25T18:30:33Z",
   "repositories": [
     "ultimate-devops-guide",
     "ultimate-ai-engineering-guide",
@@ -8,9 +8,9 @@
     "ultimate-platform-engineering-guide",
     "mchittineni",
     "india-village-finder",
+    "repo-radar",
     "cloud-platform-skills",
     "sports-monitor",
-    "repo-radar",
     "uk-river-flow",
     "eks-terraform",
     "ai-job-serve",
@@ -29,8 +29,8 @@
     "aws-platform-engineering-lab",
     "homebrew-tap",
     "mutual-fund-analysis-tracker",
-    "issue-radar",
     "tariff-beacon",
+    "issue-radar",
     ".github"
   ]
 }
