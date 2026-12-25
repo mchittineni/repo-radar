@@ -18,8 +18,8 @@
   {
     "repo": "fde-from-scratch",
     "stars": 12,
-    "forks": 8,
-    "issues": 21,
+    "forks": 9,
+    "issues": 23,
     "lastUpdated": "2026-12-24T09:33:01Z",
     "lastCommit": "586080469784f5205e136df12bee19068ae500d5"
   },
@@ -37,31 +37,23 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "2c8e69287e3fe86cfb9a906a66b1e729d1a8da64"
+    "lastCommit": "41c47a9b8ecd4d1b70152184b872c3672c1ea80f"
   },
   {
     "repo": "india-village-finder",
     "stars": 4,
-    "forks": 6,
+    "forks": 7,
     "issues": 74,
-    "lastUpdated": "2026-12-24T11:20:36Z",
-    "lastCommit": "c089529e90f9619805b64d93b9a95d4af557aa73"
+    "lastUpdated": "2026-12-25T01:22:38Z",
+    "lastCommit": "d000d308cea9e1913eaaa44f6f6b4863ebd15b02"
   },
   {
     "repo": "cloud-platform-skills",
     "stars": 2,
     "forks": 5,
-    "issues": 19,
+    "issues": 13,
     "lastUpdated": "2026-12-24T13:45:15Z",
-    "lastCommit": "e2e7b218ed37faca0827a84cbee4ead958ef4292"
-  },
-  {
-    "repo": "uk-river-flow",
-    "stars": 2,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:29:23Z",
-    "lastCommit": "790fe1209c20b3b5ae8d7071ce28eb1250a1defd"
+    "lastCommit": "9b0c99468908a9d820594b12f6069bd196783f1c"
   },
   {
     "repo": "sports-monitor",
@@ -70,6 +62,22 @@
     "issues": 55,
     "lastUpdated": "2026-10-27T11:51:42Z",
     "lastCommit": "466a48ebf3424dcea09f747faec55744c2bdbab3"
+  },
+  {
+    "repo": "repo-radar",
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:24:51Z",
+    "lastCommit": "5699d3c4e01ef8c00b8c1efd64f4cfa5f4e24755"
+  },
+  {
+    "repo": "uk-river-flow",
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:29:23Z",
+    "lastCommit": "790fe1209c20b3b5ae8d7071ce28eb1250a1defd"
   },
   {
     "repo": "eks-terraform",
@@ -86,14 +94,6 @@
     "issues": 0,
     "lastUpdated": "2026-10-27T12:05:54Z",
     "lastCommit": "9c14fb93886c528b2734fef58d7778b5e10c354e"
-  },
-  {
-    "repo": "repo-radar",
-    "stars": 2,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "d2bef3cfec95ea501b8172160eda20499f543975"
   },
   {
     "repo": "mchittineni-portfolio",
@@ -131,9 +131,9 @@
     "repo": "bengaluru-traffic",
     "stars": 1,
     "forks": 9,
-    "issues": 8,
+    "issues": 6,
     "lastUpdated": "2026-12-24T15:25:01Z",
-    "lastCommit": "5ea89de912bbb39c24743944ba7f6f7c6fa22eba"
+    "lastCommit": "18f09318c26f492af8c2190ee7a327b55c259ab3"
   },
   {
     "repo": "blast-radius-check",
@@ -216,20 +216,20 @@
     "lastCommit": "36d457ed93f63d66e32bddfa6d69143d1683a9b0"
   },
   {
+    "repo": "issue-radar",
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-18T11:18:05Z",
+    "lastCommit": "de2e572a2acd8c899fc4056b554f6c627e7ca41e"
+  },
+  {
     "repo": "tariff-beacon",
     "stars": 0,
     "forks": 0,
     "issues": 84,
     "lastUpdated": "2026-12-24T16:11:57Z",
     "lastCommit": "14038dc3f9f87965f323da6c6a6e8996e2f7aee1"
-  },
-  {
-    "repo": "issue-radar",
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "b87a2ec62be77e7bec7ae032aa15ae7bc0f94960"
   },
   {
     "repo": ".github",

@@ -6,7 +6,7 @@
 
 Every repository, star, commit, and CI result — refreshed automatically by GitHub Actions. 🤖
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--24%2018%3A29%20UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--25%2005%3A13%20UTC-blue?style=flat-square)
 ![Repositories](https://img.shields.io/badge/Repositories-30-6f42c1?style=flat-square)
 ![Stars](https://img.shields.io/badge/Stars-169-f1c40f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
@@ -29,7 +29,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **30** | **169** | **89** | **525** | **22** | **21/30** | **9** |
+| **30** | **169** | **91** | **519** | **22** | **22/30** | **9** |
 
 ## 🏆 Star leaderboard
 
@@ -43,33 +43,33 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 ## ⏱️ Freshly pushed
 
-- 🔥 **[tariff-beacon](https://github.com/mchittineni/tariff-beacon)** · 2 hours ago · [docs(collectors): explain how to approve dropped prices](https://github.com/mchittineni/tariff-beacon/commit/14038dc3f9f87965f323da6c6a6e8996e2f7aee1)
-- 🔥 **[bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic)** · 3 hours ago · [fix(viewer): show startup errors when rendering libraries...](https://github.com/mchittineni/bengaluru-traffic/commit/5ea89de912bbb39c24743944ba7f6f7c6fa22eba)
-- 🔥 **[cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills)** · 4 hours ago · [chore(release): 1.2.1 (#72)](https://github.com/mchittineni/cloud-platform-skills/commit/e2e7b218ed37faca0827a84cbee4ead958ef4292)
-- 🔥 **[.github](https://github.com/mchittineni/.github)** · 5 hours ago · [chore: add default PR and issue templates](https://github.com/mchittineni/.github/commit/d3fd64595f88058b5ec6c122286695109399b155)
-- 🔥 **[india-village-finder](https://github.com/mchittineni/india-village-finder)** · 7 hours ago · [docs: correct the CODEOWNERS comment](https://github.com/mchittineni/india-village-finder/commit/c089529e90f9619805b64d93b9a95d4af557aa73)
-- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · 7 hours ago · [ci: bump surge from 0.58.0 to 0.59.0 in the npm-tools gro...](https://github.com/mchittineni/ultimate-devops-guide/commit/436d8c9269d55286c61b8601679353753eff2408)
+- 🔥 **[india-village-finder](https://github.com/mchittineni/india-village-finder)** · 3 hours ago · [fix(web): reopen sidebar for search shortcut](https://github.com/mchittineni/india-village-finder/commit/d000d308cea9e1913eaaa44f6f6b4863ebd15b02)
+- 🔥 **[tariff-beacon](https://github.com/mchittineni/tariff-beacon)** · 13 hours ago · [docs(collectors): explain how to approve dropped prices](https://github.com/mchittineni/tariff-beacon/commit/14038dc3f9f87965f323da6c6a6e8996e2f7aee1)
+- 🔥 **[bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic)** · 13 hours ago · [feat(analysis): account for Karnataka public holidays (#36)](https://github.com/mchittineni/bengaluru-traffic/commit/18f09318c26f492af8c2190ee7a327b55c259ab3)
+- 🔥 **[cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills)** · 15 hours ago · [docs: fix registry login and test shards in CI examples (...](https://github.com/mchittineni/cloud-platform-skills/commit/9b0c99468908a9d820594b12f6069bd196783f1c)
+- 🔥 **[.github](https://github.com/mchittineni/.github)** · 16 hours ago · [chore: add default PR and issue templates](https://github.com/mchittineni/.github/commit/d3fd64595f88058b5ec6c122286695109399b155)
+- 🔥 **[ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide)** · 17 hours ago · [ci: bump surge from 0.58.0 to 0.59.0 in the npm-tools gro...](https://github.com/mchittineni/ultimate-devops-guide/commit/436d8c9269d55286c61b8601679353753eff2408)
 
 ## 🧬 Language mix
 
 <sub>Open a language to see every repository that uses it, largest first.</sub>
 
 <details>
-<summary>🟨 <strong>JavaScript</strong> <code>██████████████████████</code> 91.7% · 11 repos</summary>
+<summary>🟨 <strong>JavaScript</strong> <code>██████████████████████</code> 91.6% · 11 repos</summary>
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [certops](https://github.com/mchittineni/certops) | 47.6 MB | ⭐ 1 | yesterday |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 475.9 KB | ⭐ 4 | 7 hours ago |
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 430.1 KB | ⭐ 12 | 8 hours ago |
-| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 382.3 KB | ⭐ 2 | yesterday |
+| 🔥 [certops](https://github.com/mchittineni/certops) | 47.6 MB | ⭐ 1 | 2 days ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 479.5 KB | ⭐ 4 | 3 hours ago |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 430.1 KB | ⭐ 12 | 19 hours ago |
+| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 382.3 KB | ⭐ 2 | 2 days ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 97.1 KB | ⭐ 2 | 3 weeks ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 26.6 KB | ⭐ 1 | 3 hours ago |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 26.6 KB | ⭐ 1 | 13 hours ago |
 | 🌱 [blast-radius-check](https://github.com/mchittineni/blast-radius-check) | 5.6 KB | ⭐ 1 | 1 month ago |
 | 🌱 [blast-radius-indexer](https://github.com/mchittineni/blast-radius-indexer) | 5.2 KB | ⭐ 1 | 1 month ago |
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2.0 KB | ⭐ 2 | 1 month ago |
 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 1.2 KB | ⭐ 1 | 1 week ago |
-| 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 1.2 KB | ⭐ 0 | 2 hours ago |
+| 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 1.2 KB | ⭐ 0 | 13 hours ago |
 
 </details>
 
@@ -80,10 +80,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 |------------|-----:|------:|---------|
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 433.2 KB | ⭐ 2 | 1 month ago |
 | 🌱 [mutual-fund-analysis-tracker](https://github.com/mchittineni/mutual-fund-analysis-tracker) | 385.7 KB | ⭐ 1 | 1 month ago |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 247.1 KB | ⭐ 4 | 7 hours ago |
-| 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 163.3 KB | ⭐ 2 | 4 hours ago |
-| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 150.5 KB | ⭐ 74 | 7 hours ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 125.5 KB | ⭐ 1 | 3 hours ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 247.1 KB | ⭐ 4 | 3 hours ago |
+| 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 163.3 KB | ⭐ 2 | 15 hours ago |
+| 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 150.5 KB | ⭐ 74 | 17 hours ago |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 130.3 KB | ⭐ 1 | 13 hours ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 89.9 KB | ⭐ 2 | 3 weeks ago |
 | ✨ [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 89.7 KB | ⭐ 37 | 5 days ago |
 | 🌱 [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 89.2 KB | ⭐ 7 | 2 weeks ago |
@@ -91,7 +91,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | ✨ [issue-radar](https://github.com/mchittineni/issue-radar) | 54.9 KB | ⭐ 0 | 6 days ago |
 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 52.0 KB | ⭐ 2 | 3 weeks ago |
 | ✨ [community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe) | 17.4 KB | ⭐ 1 | 1 week ago |
-| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 17.3 KB | ⭐ 2 | yesterday |
+| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 17.3 KB | ⭐ 2 | 2 days ago |
 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 13.9 KB | ⭐ 1 | 1 week ago |
 
 </details>
@@ -110,18 +110,18 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [gke-terraform](https://github.com/mchittineni/gke-terraform) | 25.7 KB | ⭐ 1 | 1 month ago |
 | 🌱 [aks-terraform](https://github.com/mchittineni/aks-terraform) | 22.9 KB | ⭐ 1 | 1 month ago |
 | 🌱 [Terraform-Scripts](https://github.com/mchittineni/Terraform-Scripts) | 22.4 KB | ⭐ 2 | 1 month ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 6.2 KB | ⭐ 1 | 3 hours ago |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 6.2 KB | ⭐ 1 | 13 hours ago |
 
 </details>
 
 <details>
-<summary>🔷 <strong>TypeScript</strong> <code>█░░░░░░░░░░░░░░░░░░░░░</code> 1.2% · 6 repos</summary>
+<summary>🔷 <strong>TypeScript</strong> <code>█░░░░░░░░░░░░░░░░░░░░░</code> 1.3% · 6 repos</summary>
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 185.1 KB | ⭐ 2 | 1 month ago |
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 179.8 KB | ⭐ 2 | 1 month ago |
-| 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 93.3 KB | ⭐ 0 | 2 hours ago |
+| 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 153.7 KB | ⭐ 0 | 13 hours ago |
 | 🌱 [blast-radius-indexer](https://github.com/mchittineni/blast-radius-indexer) | 83.8 KB | ⭐ 1 | 1 month ago |
 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 70.9 KB | ⭐ 1 | 1 week ago |
 | 🌱 [blast-radius-check](https://github.com/mchittineni/blast-radius-check) | 56.6 KB | ⭐ 1 | 1 month ago |
@@ -129,17 +129,17 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 </details>
 
 <details>
-<summary>🌐 <strong>HTML</strong> <code>█░░░░░░░░░░░░░░░░░░░░░</code> 0.5% · 7 repos</summary>
+<summary>🌐 <strong>HTML</strong> <code>█░░░░░░░░░░░░░░░░░░░░░</code> 0.4% · 7 repos</summary>
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 186.7 KB | ⭐ 2 | 1 month ago |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 34.7 KB | ⭐ 4 | 7 hours ago |
-| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 10.7 KB | ⭐ 1 | 3 hours ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 34.8 KB | ⭐ 4 | 3 hours ago |
+| 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 10.7 KB | ⭐ 1 | 13 hours ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 7.5 KB | ⭐ 2 | 3 weeks ago |
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 3.4 KB | ⭐ 12 | 8 hours ago |
-| 🔥 [certops](https://github.com/mchittineni/certops) | 1.9 KB | ⭐ 1 | yesterday |
-| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 1.1 KB | ⭐ 2 | yesterday |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 3.4 KB | ⭐ 12 | 19 hours ago |
+| 🔥 [certops](https://github.com/mchittineni/certops) | 1.9 KB | ⭐ 1 | 2 days ago |
+| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 1.1 KB | ⭐ 2 | 2 days ago |
 
 </details>
 
@@ -148,11 +148,11 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 69.1 KB | ⭐ 12 | 8 hours ago |
-| 🔥 [certops](https://github.com/mchittineni/certops) | 56.6 KB | ⭐ 1 | yesterday |
-| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 29.7 KB | ⭐ 4 | 7 hours ago |
+| 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 69.1 KB | ⭐ 12 | 19 hours ago |
+| 🔥 [certops](https://github.com/mchittineni/certops) | 56.6 KB | ⭐ 1 | 2 days ago |
+| 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 30.3 KB | ⭐ 4 | 3 hours ago |
 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 22.7 KB | ⭐ 1 | 1 week ago |
-| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 18.2 KB | ⭐ 2 | yesterday |
+| 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 18.2 KB | ⭐ 2 | 2 days ago |
 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 15.2 KB | ⭐ 2 | 3 weeks ago |
 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 10.7 KB | ⭐ 2 | 1 month ago |
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 670 B | ⭐ 2 | 1 month ago |
@@ -189,7 +189,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 5.6 KB | ⭐ 2 | 1 month ago |
 | 🌱 [gke-terraform](https://github.com/mchittineni/gke-terraform) | 4.5 KB | ⭐ 1 | 1 month ago |
 | 🌱 [aks-terraform](https://github.com/mchittineni/aks-terraform) | 4.5 KB | ⭐ 1 | 1 month ago |
-| 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 4.3 KB | ⭐ 2 | 4 hours ago |
+| 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 4.3 KB | ⭐ 2 | 15 hours ago |
 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 3.6 KB | ⭐ 2 | 3 weeks ago |
 | 🌱 [ai-job-serve](https://github.com/mchittineni/ai-job-serve) | 1.7 KB | ⭐ 2 | 1 month ago |
 | ✨ [issue-radar](https://github.com/mchittineni/issue-radar) | 753 B | ⭐ 0 | 6 days ago |
@@ -212,7 +212,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 |------------|-----:|------:|---------|
 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 10.1 KB | ⭐ 2 | 1 month ago |
 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 8.4 KB | ⭐ 1 | 1 week ago |
-| 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 5.9 KB | ⭐ 2 | 4 hours ago |
+| 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 5.9 KB | ⭐ 2 | 15 hours ago |
 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 5.1 KB | ⭐ 1 | 1 month ago |
 
 </details>
@@ -313,7 +313,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | Repository | Code | Stars | Updated |
 |------------|-----:|------:|---------|
-| 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 681 B | ⭐ 0 | 2 hours ago |
+| 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 681 B | ⭐ 0 | 13 hours ago |
 
 </details>
 
@@ -323,36 +323,36 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | # | Repository | ⭐ | 🍴 | 🐛 | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 74 | 39 | 20 | ✅ pass | 7 hours ago |
+| 🥇 | 🔥 [ultimate-devops-guide](https://github.com/mchittineni/ultimate-devops-guide) | 74 | 39 | 20 | ✅ pass | 17 hours ago |
 | 🥈 | ✨ [ultimate-ai-engineering-guide](https://github.com/mchittineni/ultimate-ai-engineering-guide) | 37 | 8 | 20 | ✅ pass | 5 days ago |
-| 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 12 | 8 | 21 | ✅ pass | 8 hours ago |
+| 🥉 | 🔥 [fde-from-scratch](https://github.com/mchittineni/fde-from-scratch) | 12 | 9 | 23 | 🔄 running | 19 hours ago |
 | 4 | 🌱 [ultimate-platform-engineering-guide](https://github.com/mchittineni/ultimate-platform-engineering-guide) | 7 | 5 | 19 | ✅ pass | 2 weeks ago |
 | 5 | 🌱 [mchittineni](https://github.com/mchittineni/mchittineni) | 4 | 1 | 0 | ✅ pass | 1 month ago |
-| 6 | 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 4 | 6 | 74 | 🔄 running | 7 hours ago |
-| 7 | 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 2 | 5 | 19 | 🔄 running | 4 hours ago |
-| 8 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 2 | 0 | 0 | ✅ pass | 3 weeks ago |
-| 9 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2 | 0 | 55 | ❌ fail | 1 month ago |
-| 10 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 2 | 1 | 24 | ✅ pass | 1 month ago |
-| 11 | 🌱 [ai-job-serve](https://github.com/mchittineni/ai-job-serve) | 2 | 0 | 0 | ✅ pass | 1 month ago |
-| 12 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 2 | 0 | 0 | 🔄 running | 3 weeks ago |
+| 6 | 🔥 [india-village-finder](https://github.com/mchittineni/india-village-finder) | 4 | 7 | 74 | 🔄 running | 3 hours ago |
+| 7 | 🔥 [cloud-platform-skills](https://github.com/mchittineni/cloud-platform-skills) | 2 | 5 | 13 | ✅ pass | 15 hours ago |
+| 8 | 🌱 [sports-monitor](https://github.com/mchittineni/sports-monitor) | 2 | 0 | 55 | ✅ pass | 1 month ago |
+| 9 | 🌱 [repo-radar](https://github.com/mchittineni/repo-radar) | 2 | 0 | 0 | 🔄 running | 3 weeks ago |
+| 10 | 🌱 [uk-river-flow](https://github.com/mchittineni/uk-river-flow) | 2 | 0 | 0 | ✅ pass | 3 weeks ago |
+| 11 | 🌱 [eks-terraform](https://github.com/mchittineni/eks-terraform) | 2 | 1 | 24 | ✅ pass | 1 month ago |
+| 12 | 🌱 [ai-job-serve](https://github.com/mchittineni/ai-job-serve) | 2 | 0 | 0 | ✅ pass | 1 month ago |
 | 13 | 🌱 [mchittineni-portfolio](https://github.com/mchittineni/mchittineni-portfolio) | 2 | 0 | 0 | ❌ fail | 1 month ago |
 | 14 | 🌱 [iacsecbench](https://github.com/mchittineni/iacsecbench) | 2 | 1 | 0 | ✅ pass | 1 month ago |
 | 15 | 🌱 [Terraform-Scripts](https://github.com/mchittineni/Terraform-Scripts) | 2 | 1 | 10 | ✅ pass | 1 month ago |
-| 16 | 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 2 | 3 | 32 | ✅ pass | yesterday |
-| 17 | 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 1 | 9 | 8 | 🔄 running | 3 hours ago |
+| 16 | 🔥 [tf-arch-diagram-generator](https://github.com/mchittineni/tf-arch-diagram-generator) | 2 | 3 | 32 | ✅ pass | 2 days ago |
+| 17 | 🔥 [bengaluru-traffic](https://github.com/mchittineni/bengaluru-traffic) | 1 | 9 | 6 | 🔄 running | 13 hours ago |
 | 18 | 🌱 [blast-radius-check](https://github.com/mchittineni/blast-radius-check) | 1 | 1 | 0 | ✅ pass | 1 month ago |
 | 19 | 🌱 [gke-terraform](https://github.com/mchittineni/gke-terraform) | 1 | 0 | 28 | ✅ pass | 1 month ago |
 | 20 | 🌱 [blast-radius-indexer](https://github.com/mchittineni/blast-radius-indexer) | 1 | 0 | 0 | ✅ pass | 1 month ago |
 | 21 | ✨ [sprocketry](https://github.com/mchittineni/sprocketry) | 1 | 0 | 25 | ✅ pass | 1 week ago |
 | 22 | 🌱 [aks-terraform](https://github.com/mchittineni/aks-terraform) | 1 | 0 | 26 | ✅ pass | 1 month ago |
-| 23 | 🔥 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 31 | ❌ fail | yesterday |
+| 23 | 🔥 [certops](https://github.com/mchittineni/certops) | 1 | 0 | 31 | ❌ fail | 2 days ago |
 | 24 | ✨ [community-tic-tac-toe](https://github.com/mchittineni/community-tic-tac-toe) | 1 | 0 | 0 | ✅ pass | 1 week ago |
 | 25 | 🌱 [aws-platform-engineering-lab](https://github.com/mchittineni/aws-platform-engineering-lab) | 1 | 0 | 29 | 🔄 running | 1 month ago |
 | 26 | 🌱 [homebrew-tap](https://github.com/mchittineni/homebrew-tap) | 1 | 0 | 0 | ✅ pass | 1 month ago |
 | 27 | 🌱 [mutual-fund-analysis-tracker](https://github.com/mchittineni/mutual-fund-analysis-tracker) | 1 | 1 | 0 | ✅ pass | 1 month ago |
-| 28 | 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 0 | 0 | 84 | ✅ pass | 2 hours ago |
-| 29 | ✨ [issue-radar](https://github.com/mchittineni/issue-radar) | 0 | 0 | 0 | ✅ pass | 6 days ago |
-| 30 | 🔥 [.github](https://github.com/mchittineni/.github) | 0 | 0 | 0 | · none | 5 hours ago |
+| 28 | ✨ [issue-radar](https://github.com/mchittineni/issue-radar) | 0 | 0 | 0 | ✅ pass | 6 days ago |
+| 29 | 🔥 [tariff-beacon](https://github.com/mchittineni/tariff-beacon) | 0 | 0 | 84 | ✅ pass | 13 hours ago |
+| 30 | 🔥 [.github](https://github.com/mchittineni/.github) | 0 | 0 | 0 | · none | 16 hours ago |
 
 <sub>Click any repository below to expand commit info, languages, and topics.</sub>
 
@@ -379,7 +379,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [ci: bump surge from 0.58.0 to 0.59.0 in the npm-tools group (#43)](https://github.com/mchittineni/ultimate-devops-guide/commit/436d8c9269d55286c61b8601679353753eff2408) |
 | **Commit date** | `2026-12-24` |
 | **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-12-24` (7 hours ago) |
+| **Repo updated** | `2026-12-24` (17 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` |
 | **Topics** | `aws` · `azure` · `cicd` · `cloud-engineering` · `devops` · `devops-interview-questions` |
@@ -429,8 +429,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   <strong><a href="https://github.com/mchittineni/fde-from-scratch">fde-from-scratch</a></strong>
   &nbsp;<sub><code>fde-from-scratch</code></sub>
   &nbsp;·&nbsp; ⭐ 12
-  &nbsp;·&nbsp; 🍴 8
-  &nbsp;·&nbsp; CI ✅ pass
+  &nbsp;·&nbsp; 🍴 9
+  &nbsp;·&nbsp; CI 🔄 running
   <br><sub>A free, open-source field guide to becoming a Forward Deployed Engineer: guided learning tracks, hands-on labs, a vetted resource library…</sub>
 </summary>
 <br>
@@ -445,7 +445,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [ci: set job timeouts](https://github.com/mchittineni/fde-from-scratch/commit/586080469784f5205e136df12bee19068ae500d5) |
 | **Commit date** | `2026-12-24` |
 | **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-24` (8 hours ago) |
+| **Repo updated** | `2026-12-24` (19 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🟨 `JavaScript` · 🎨 `CSS` · 🌐 `HTML` |
 | **Topics** | `applied-ai` · `career-development` · `data-engineering` · `education` · `fde` · `field-engineering` |
@@ -507,8 +507,8 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/2c8e69287e3fe86cfb9a906a66b1e729d1a8da64) |
-| **Commit date** | `2026-12-24` |
+| **Latest commit** | [chore(snake): refresh contribution animation [skip ci]](https://github.com/mchittineni/mchittineni/commit/41c47a9b8ecd4d1b70152184b872c3672c1ea80f) |
+| **Commit date** | `2026-12-25` |
 | **Author** | `github-actions[bot]` |
 | **Repo updated** | `2026-11-12` (1 month ago) |
 | **License** | `MIT License` |
@@ -527,7 +527,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   <strong><a href="https://github.com/mchittineni/india-village-finder">India Village Finder</a></strong>
   &nbsp;<sub><code>india-village-finder</code></sub> &nbsp;·&nbsp; <code>Active build</code>
   &nbsp;·&nbsp; ⭐ 4
-  &nbsp;·&nbsp; 🍴 6
+  &nbsp;·&nbsp; 🍴 7
   &nbsp;·&nbsp; CI 🔄 running
   <br><sub>Interactive maps and search across Indian villages, joining LGD administrative hierarchies with live market prices, farm schemes, and soil profiles.</sub>
 </summary>
@@ -540,10 +540,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [docs: correct the CODEOWNERS comment](https://github.com/mchittineni/india-village-finder/commit/c089529e90f9619805b64d93b9a95d4af557aa73) |
+| **Latest commit** | [fix(web): reopen sidebar for search shortcut](https://github.com/mchittineni/india-village-finder/commit/d000d308cea9e1913eaaa44f6f6b4863ebd15b02) |
 | **Commit date** | `2026-12-24` |
-| **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-24` (7 hours ago) |
+| **Author** | `Dharam Dan` |
+| **Repo updated** | `2026-12-25` (3 hours ago) |
 | **License** | `Other` |
 | **Languages** | 🟨 `JavaScript` · 🐍 `Python` · 🌐 `HTML` · 🎨 `CSS` |
 | **Topics** | `awesome-gis` · `awesome-india` · `awesome-opendata` · `awesome-public-datasets` · `gis` · `hindi` |
@@ -561,7 +561,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
   &nbsp;<sub><code>cloud-platform-skills</code></sub> &nbsp;·&nbsp; <code>Active build</code>
   &nbsp;·&nbsp; ⭐ 2
   &nbsp;·&nbsp; 🍴 5
-  &nbsp;·&nbsp; CI 🔄 running
+  &nbsp;·&nbsp; CI ✅ pass
   <br><sub>40+ eval-gated agent skills for cloud, platform, SRE, security, and FinOps work — portable across Claude Code, Antigravity/Gemini, Codex, Cursor, and Copilot.</sub>
 </summary>
 <br>
@@ -573,16 +573,82 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [chore(release): 1.2.1 (#72)](https://github.com/mchittineni/cloud-platform-skills/commit/e2e7b218ed37faca0827a84cbee4ead958ef4292) |
-| **Commit date** | `2026-12-24` |
-| **Author** | `github-actions[bot]` |
-| **Repo updated** | `2026-12-24` (4 hours ago) |
+| **Latest commit** | [docs: fix registry login and test shards in CI examples (#77)](https://github.com/mchittineni/cloud-platform-skills/commit/9b0c99468908a9d820594b12f6069bd196783f1c) |
+| **Commit date** | `2026-12-25` |
+| **Author** | `ShahadatTest` |
+| **Repo updated** | `2026-12-24` (15 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` · 🔨 `Makefile` · 🐚 `Shell` |
 | **Topics** | `agent-skill` · `agent-skills` · `agentic-ai` · `ai` · `ai-agents` · `claude` |
 | **Tech stack** | `Python` · `Agent Skills` · `FinOps` · `SecOps` · `SRE` |
 
 <a href="https://github.com/mchittineni/cloud-platform-skills">Open repository →</a>
+
+</details>
+
+<!-- repo:sports-monitor -->
+<details>
+<summary>
+  🌱
+  <strong><a href="https://github.com/mchittineni/sports-monitor">Sports Monitor</a></strong>
+  &nbsp;<sub><code>sports-monitor</code></sub> &nbsp;·&nbsp; <code>Showcase</code>
+  &nbsp;·&nbsp; ⭐ 2
+  &nbsp;·&nbsp; 🍴 0
+  &nbsp;·&nbsp; CI ✅ pass
+  <br><sub>Cloud-native web app that visualises live sports activity worldwide in real time through an interactive map interface.</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/mchittineni/sports-monitor?style=flat-square)
+![Forks](https://img.shields.io/github/forks/mchittineni/sports-monitor?style=flat-square)
+![Issues](https://img.shields.io/github/issues/mchittineni/sports-monitor?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/mchittineni/sports-monitor?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [chore(deps): bump aquasecurity/trivy-action from 0.28.0 to 0.36.0 in the actions group...](https://github.com/mchittineni/sports-monitor/commit/466a48ebf3424dcea09f747faec55744c2bdbab3) |
+| **Commit date** | `2026-12-24` |
+| **Author** | `dependabot[bot]` |
+| **Repo updated** | `2026-10-27` (1 month ago) |
+| **License** | `MIT License` |
+| **Languages** | 🌐 `HTML` · 🔷 `TypeScript` · 🏗️ `HCL` · 🐚 `Shell` · 🧠 `Batchfile` |
+| **Topics** | _None_ |
+| **Tech stack** | `HTML` · `Cloud` · `Real-time` · `Maps` |
+
+<a href="https://github.com/mchittineni/sports-monitor">Open repository →</a>
+
+</details>
+
+<!-- repo:repo-radar -->
+<details>
+<summary>
+  🌱
+  <strong><a href="https://github.com/mchittineni/repo-radar">Repo Radar</a></strong>
+  &nbsp;<sub><code>repo-radar</code></sub> &nbsp;·&nbsp; <code>Active build</code>
+  &nbsp;·&nbsp; ⭐ 2
+  &nbsp;·&nbsp; 🍴 0
+  &nbsp;·&nbsp; CI 🔄 running
+  <br><sub>This tracker: discovers every repository the account owns and renders stars, CI status, commits, activity and language mix straight into README.md on a schedule.</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/mchittineni/repo-radar?style=flat-square)
+![Forks](https://img.shields.io/github/forks/mchittineni/repo-radar?style=flat-square)
+![Issues](https://img.shields.io/github/issues/mchittineni/repo-radar?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/mchittineni/repo-radar?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [fix(git-tracker): auto-updated project status with latest changes [skip ci]](https://github.com/mchittineni/repo-radar/commit/5699d3c4e01ef8c00b8c1efd64f4cfa5f4e24755) |
+| **Commit date** | `2026-12-24` |
+| **Author** | `github-actions[bot]` |
+| **Repo updated** | `2026-12-03` (3 weeks ago) |
+| **License** | `MIT License` |
+| **Languages** | 🐍 `Python` · 🐚 `Shell` |
+| **Topics** | `automation` · `dashboard` · `developer-tools` · `devops-tools` · `github-actions` · `github-api` |
+| **Tech stack** | `Python` · `GitHub Actions` · `GitHub API` · `Markdown` |
+
+<a href="https://github.com/mchittineni/repo-radar">Open repository →</a>
 
 </details>
 
@@ -615,39 +681,6 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Topics** | `data-visualization` · `environment-agency` · `geojson` · `github-actions` · `hydrology` · `interactive-map` |
 
 <a href="https://github.com/mchittineni/uk-river-flow">Open repository →</a>
-
-</details>
-
-<!-- repo:sports-monitor -->
-<details>
-<summary>
-  🌱
-  <strong><a href="https://github.com/mchittineni/sports-monitor">Sports Monitor</a></strong>
-  &nbsp;<sub><code>sports-monitor</code></sub> &nbsp;·&nbsp; <code>Showcase</code>
-  &nbsp;·&nbsp; ⭐ 2
-  &nbsp;·&nbsp; 🍴 0
-  &nbsp;·&nbsp; CI ❌ fail
-  <br><sub>Cloud-native web app that visualises live sports activity worldwide in real time through an interactive map interface.</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/mchittineni/sports-monitor?style=flat-square)
-![Forks](https://img.shields.io/github/forks/mchittineni/sports-monitor?style=flat-square)
-![Issues](https://img.shields.io/github/issues/mchittineni/sports-monitor?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/mchittineni/sports-monitor?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [chore(deps): bump aquasecurity/trivy-action from 0.28.0 to 0.36.0 in the actions group...](https://github.com/mchittineni/sports-monitor/commit/466a48ebf3424dcea09f747faec55744c2bdbab3) |
-| **Commit date** | `2026-12-24` |
-| **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-10-27` (1 month ago) |
-| **License** | `MIT License` |
-| **Languages** | 🌐 `HTML` · 🔷 `TypeScript` · 🏗️ `HCL` · 🐚 `Shell` · 🧠 `Batchfile` |
-| **Topics** | _None_ |
-| **Tech stack** | `HTML` · `Cloud` · `Real-time` · `Maps` |
-
-<a href="https://github.com/mchittineni/sports-monitor">Open repository →</a>
 
 </details>
 
@@ -714,39 +747,6 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Tech stack** | `Python` · `Gemini` · `SQLite` · `Automation` |
 
 <a href="https://github.com/mchittineni/ai-job-serve">Open repository →</a>
-
-</details>
-
-<!-- repo:repo-radar -->
-<details>
-<summary>
-  🌱
-  <strong><a href="https://github.com/mchittineni/repo-radar">Repo Radar</a></strong>
-  &nbsp;<sub><code>repo-radar</code></sub> &nbsp;·&nbsp; <code>Active build</code>
-  &nbsp;·&nbsp; ⭐ 2
-  &nbsp;·&nbsp; 🍴 0
-  &nbsp;·&nbsp; CI 🔄 running
-  <br><sub>This tracker: discovers every repository the account owns and renders stars, CI status, commits, activity and language mix straight into README.md on a schedule.</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/mchittineni/repo-radar?style=flat-square)
-![Forks](https://img.shields.io/github/forks/mchittineni/repo-radar?style=flat-square)
-![Issues](https://img.shields.io/github/issues/mchittineni/repo-radar?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/mchittineni/repo-radar?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [ci: set job timeouts](https://github.com/mchittineni/repo-radar/commit/d2bef3cfec95ea501b8172160eda20499f543975) |
-| **Commit date** | `2026-12-24` |
-| **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-03` (3 weeks ago) |
-| **License** | `MIT License` |
-| **Languages** | 🐍 `Python` · 🐚 `Shell` |
-| **Topics** | `automation` · `dashboard` · `developer-tools` · `devops-tools` · `github-actions` · `github-api` |
-| **Tech stack** | `Python` · `GitHub Actions` · `GitHub API` · `Markdown` |
-
-<a href="https://github.com/mchittineni/repo-radar">Open repository →</a>
 
 </details>
 
@@ -872,7 +872,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [ci: run the release job on Node 26 (#67)](https://github.com/mchittineni/tf-arch-diagram-generator/commit/f674ffc4cf17e9e8e58bf24f02add9d050432857) |
 | **Commit date** | `2026-12-24` |
 | **Author** | `Manideep Chittineni` |
-| **Repo updated** | `2026-12-22` (yesterday) |
+| **Repo updated** | `2026-12-22` (2 days ago) |
 | **License** | `MIT License` |
 | **Languages** | 🟨 `JavaScript` · 🎨 `CSS` · 🐍 `Python` · 🌐 `HTML` |
 | **Topics** | `architecture-diagram` · `aws` · `azure` · `cli` · `devops` · `diagram` |
@@ -901,10 +901,10 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 | | |
 |---|---|
-| **Latest commit** | [fix(viewer): show startup errors when rendering libraries fail (#25)](https://github.com/mchittineni/bengaluru-traffic/commit/5ea89de912bbb39c24743944ba7f6f7c6fa22eba) |
-| **Commit date** | `2026-12-24` |
-| **Author** | `cyber-suraj` |
-| **Repo updated** | `2026-12-24` (3 hours ago) |
+| **Latest commit** | [feat(analysis): account for Karnataka public holidays (#36)](https://github.com/mchittineni/bengaluru-traffic/commit/18f09318c26f492af8c2190ee7a327b55c259ab3) |
+| **Commit date** | `2026-12-25` |
+| **Author** | `ShahadatTest` |
+| **Repo updated** | `2026-12-24` (13 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🐍 `Python` · 🟨 `JavaScript` · 🌐 `HTML` · 🏗️ `HCL` |
 | **Topics** | `aws-lambda` · `bengaluru` · `machine-learning` · `openstreetmap` · `python` · `terraform` |
@@ -1098,7 +1098,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [chore(deps): bump brace-expansion from 5.0.9 to 5.1.6 (#84)](https://github.com/mchittineni/certops/commit/9a038f0960a03a4a1391e73b39e20b22cf722995) |
 | **Commit date** | `2026-12-24` |
 | **Author** | `dependabot[bot]` |
-| **Repo updated** | `2026-12-23` (yesterday) |
+| **Repo updated** | `2026-12-23` (2 days ago) |
 | **License** | `Other` |
 | **Languages** | 🟨 `JavaScript` · 🎨 `CSS` · 🌐 `HTML` |
 | **Topics** | `aws` · `aws-solutions-architect` · `azure` · `azure-administrator` · `certifications` · `cka` |
@@ -1236,6 +1236,38 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 
 </details>
 
+<!-- repo:issue-radar -->
+<details>
+<summary>
+  ✨
+  <strong><a href="https://github.com/mchittineni/issue-radar">issue-radar</a></strong>
+  &nbsp;<sub><code>issue-radar</code></sub>
+  &nbsp;·&nbsp; ⭐ 0
+  &nbsp;·&nbsp; 🍴 0
+  &nbsp;·&nbsp; CI ✅ pass
+  <br><sub>🛰️ Issue Radar: tracks every issue you've raised on public open-source projects. Detects replies, closes, labels and linked fixes on a…</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/mchittineni/issue-radar?style=flat-square)
+![Forks](https://img.shields.io/github/forks/mchittineni/issue-radar?style=flat-square)
+![Issues](https://img.shields.io/github/issues/mchittineni/issue-radar?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/mchittineni/issue-radar?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [chore(radar): refresh issue report [skip ci]](https://github.com/mchittineni/issue-radar/commit/de2e572a2acd8c899fc4056b554f6c627e7ca41e) |
+| **Commit date** | `2026-12-24` |
+| **Author** | `github-actions[bot]` |
+| **Repo updated** | `2026-12-18` (6 days ago) |
+| **License** | `MIT License` |
+| **Languages** | 🐍 `Python` · 🐚 `Shell` |
+| **Topics** | `automation` · `contributions` · `dashboard` · `developer-tools` · `github-actions` · `github-api` |
+
+<a href="https://github.com/mchittineni/issue-radar">Open repository →</a>
+
+</details>
+
 <!-- repo:tariff-beacon -->
 <details>
 <summary>
@@ -1259,44 +1291,12 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [docs(collectors): explain how to approve dropped prices](https://github.com/mchittineni/tariff-beacon/commit/14038dc3f9f87965f323da6c6a6e8996e2f7aee1) |
 | **Commit date** | `2026-12-24` |
 | **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-24` (2 hours ago) |
+| **Repo updated** | `2026-12-24` (13 hours ago) |
 | **License** | `MIT License` |
 | **Languages** | 🔷 `TypeScript` · 🟨 `JavaScript` · 🧠 `Astro` |
 | **Topics** | `astro` · `cost-of-living` · `electricity` · `electricity-prices` · `energy` · `energy-data` |
 
 <a href="https://github.com/mchittineni/tariff-beacon">Open repository →</a>
-
-</details>
-
-<!-- repo:issue-radar -->
-<details>
-<summary>
-  ✨
-  <strong><a href="https://github.com/mchittineni/issue-radar">issue-radar</a></strong>
-  &nbsp;<sub><code>issue-radar</code></sub>
-  &nbsp;·&nbsp; ⭐ 0
-  &nbsp;·&nbsp; 🍴 0
-  &nbsp;·&nbsp; CI ✅ pass
-  <br><sub>🛰️ Issue Radar: tracks every issue you've raised on public open-source projects. Detects replies, closes, labels and linked fixes on a…</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/mchittineni/issue-radar?style=flat-square)
-![Forks](https://img.shields.io/github/forks/mchittineni/issue-radar?style=flat-square)
-![Issues](https://img.shields.io/github/issues/mchittineni/issue-radar?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/mchittineni/issue-radar?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [ci: set job timeouts](https://github.com/mchittineni/issue-radar/commit/b87a2ec62be77e7bec7ae032aa15ae7bc0f94960) |
-| **Commit date** | `2026-12-24` |
-| **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-18` (6 days ago) |
-| **License** | `MIT License` |
-| **Languages** | 🐍 `Python` · 🐚 `Shell` |
-| **Topics** | `automation` · `contributions` · `dashboard` · `developer-tools` · `github-actions` · `github-api` |
-
-<a href="https://github.com/mchittineni/issue-radar">Open repository →</a>
 
 </details>
 
@@ -1323,7 +1323,7 @@ Every repository, star, commit, and CI result — refreshed automatically by Git
 | **Latest commit** | [chore: add default PR and issue templates](https://github.com/mchittineni/.github/commit/d3fd64595f88058b5ec6c122286695109399b155) |
 | **Commit date** | `2026-12-24` |
 | **Author** | `mchittineni` |
-| **Repo updated** | `2026-12-24` (5 hours ago) |
+| **Repo updated** | `2026-12-24` (16 hours ago) |
 | **License** | `No license` |
 | **Languages** | _None detected_ |
 | **Topics** | _None_ |
