@@ -2,10 +2,10 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 74,
-    "forks": 42,
+    "forks": 43,
     "issues": 21,
-    "lastUpdated": "2026-12-25T16:01:27Z",
-    "lastCommit": "fd90036a02000915ae2333cef5f2bd418fbb0b60"
+    "lastUpdated": "2026-12-25T23:37:39Z",
+    "lastCommit": "edcb54b872de7018181d29ddd434504926a0d0e7"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
@@ -17,11 +17,11 @@
   },
   {
     "repo": "fde-from-scratch",
-    "stars": 12,
-    "forks": 10,
-    "issues": 22,
-    "lastUpdated": "2026-12-25T16:01:44Z",
-    "lastCommit": "59a28923d64126809315c71bcb9c747ed766b79c"
+    "stars": 13,
+    "forks": 11,
+    "issues": 17,
+    "lastUpdated": "2026-12-25T23:37:45Z",
+    "lastCommit": "ab1ebff0a65af2a44ff429b27106c499238f1e84"
   },
   {
     "repo": "ultimate-platform-engineering-guide",
@@ -37,7 +37,7 @@
     "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "c2ade1924eef73029e5a90f08d7ef27c5bac5114"
+    "lastCommit": "c62d9246ffb6247ede943758e9359142184d0e56"
   },
   {
     "repo": "india-village-finder",
@@ -48,20 +48,36 @@
     "lastCommit": "d000d308cea9e1913eaaa44f6f6b4863ebd15b02"
   },
   {
-    "repo": "repo-radar",
+    "repo": "iacsecbench",
     "stars": 2,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "a4337f5be0c154edb359725ea42f230ba8ff6e0f"
+    "forks": 1,
+    "issues": 2,
+    "lastUpdated": "2026-11-04T10:41:08Z",
+    "lastCommit": "811f8b788e17d064bbaede4a9eea73fa2e688528"
+  },
+  {
+    "repo": "tf-arch-diagram-generator",
+    "stars": 2,
+    "forks": 5,
+    "issues": 32,
+    "lastUpdated": "2026-12-25T23:38:06Z",
+    "lastCommit": "cbde1a2a6c800adb933803af73b9b71352d4addb"
   },
   {
     "repo": "cloud-platform-skills",
     "stars": 2,
     "forks": 5,
-    "issues": 14,
-    "lastUpdated": "2026-12-25T16:01:38Z",
-    "lastCommit": "9b0c99468908a9d820594b12f6069bd196783f1c"
+    "issues": 12,
+    "lastUpdated": "2026-12-25T23:38:00Z",
+    "lastCommit": "72e45a1ad0884453c84d374297bd6cc75f5f77d5"
+  },
+  {
+    "repo": "repo-radar",
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:24:51Z",
+    "lastCommit": "a776080f57cb0dbcf029331307f5304bef6cbc3b"
   },
   {
     "repo": "sports-monitor",
@@ -104,28 +120,12 @@
     "lastCommit": "b5cbdee80a7038000c748bf8b692475896e40b8c"
   },
   {
-    "repo": "iacsecbench",
-    "stars": 2,
-    "forks": 1,
-    "issues": 0,
-    "lastUpdated": "2026-11-04T10:41:08Z",
-    "lastCommit": "811f8b788e17d064bbaede4a9eea73fa2e688528"
-  },
-  {
     "repo": "Terraform-Scripts",
     "stars": 2,
     "forks": 1,
     "issues": 10,
     "lastUpdated": "2026-12-25T16:02:20Z",
     "lastCommit": "fd014b885699ef489b89b24c36219b1e0a1b83a1"
-  },
-  {
-    "repo": "tf-arch-diagram-generator",
-    "stars": 2,
-    "forks": 4,
-    "issues": 33,
-    "lastUpdated": "2026-12-25T16:01:54Z",
-    "lastCommit": "f674ffc4cf17e9e8e58bf24f02add9d050432857"
   },
   {
     "repo": "bengaluru-traffic",
@@ -216,12 +216,12 @@
     "lastCommit": "36d457ed93f63d66e32bddfa6d69143d1683a9b0"
   },
   {
-    "repo": "tariff-beacon",
+    "repo": "real-devops-interviews",
     "stars": 0,
     "forks": 1,
-    "issues": 86,
-    "lastUpdated": "2026-12-25T16:01:15Z",
-    "lastCommit": "629f504882b48fd8443455d35a4500fe04f5679b"
+    "issues": 32,
+    "lastUpdated": "2026-12-26T00:05:34Z",
+    "lastCommit": "1df28383e2513dfc1a7b60aefd20420428a7bb39"
   },
   {
     "repo": "issue-radar",
@@ -229,7 +229,15 @@
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "1cc9a8b51f1f749f885f7cbc1ef0624c0149f71a"
+    "lastCommit": "2d0a9a2cb5270131fa7394970aa47679ea5e5183"
+  },
+  {
+    "repo": "tariff-beacon",
+    "stars": 0,
+    "forks": 1,
+    "issues": 86,
+    "lastUpdated": "2026-12-25T16:01:15Z",
+    "lastCommit": "629f504882b48fd8443455d35a4500fe04f5679b"
   },
   {
     "repo": ".github",
