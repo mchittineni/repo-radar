@@ -78,7 +78,7 @@ python scripts/sync_repos.py --dry-run
 
 ## Running on GitHub Actions
 
-The workflow at `.github/workflows/status-update.yml` runs every 12 hours and can be triggered
+The workflow at `.github/workflows/status-update.yml` runs once a day at 03:00 UTC and can be triggered
 manually from the **Actions** tab.
 
 1. **Push this repository to your own account.** The workflow commits back to the repository it
@@ -111,7 +111,7 @@ To change the schedule, edit the `cron` expression:
 ```yaml
 on:
   schedule:
-    - cron: "0 */12 * * *"   # every 12 hours
+    - cron: "0 3 * * *"   # once a day at 03:00 UTC
 ```
 
 ## Configuration reference
