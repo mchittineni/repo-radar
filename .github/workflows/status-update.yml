@@ -2,7 +2,7 @@ name: Update Repository Status
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # every 12 hours
+    - cron: "0 3 * * *" # once a day at 03:00 UTC
   workflow_dispatch:
 
 permissions:
