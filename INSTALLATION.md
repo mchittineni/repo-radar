@@ -164,7 +164,7 @@ The entry in `data/repos.json` was renamed, deleted, or made private. Re-run
 The job only commits when files actually changed, and it needs `contents: write` permission (already
 set in the workflow).
 
-**Clones show `–`**
+**The clones badge is missing**
 Clone traffic is only readable with push access to the repository. Use a classic token from the
 account that owns the repositories, or give a fine-grained token `Administration: read`.
 
