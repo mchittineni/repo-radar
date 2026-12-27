@@ -65,17 +65,6 @@
     ],
     "status": "Stable"
   },
-  "ai-job-serve": {
-    "displayName": "AI Job Agent",
-    "description": "Autonomous job-application agent: scrapes boards, scores each listing with Gemini, then drafts a tailored resume and cover letter grounded in an Obsidian vault.",
-    "techStack": [
-      "Python",
-      "Gemini",
-      "SQLite",
-      "Automation"
-    ],
-    "status": "Experiment"
-  },
   "sports-monitor": {
     "displayName": "Sports Monitor",
     "description": "Cloud-native web app that visualises live sports activity worldwide in real time through an interactive map interface.",
@@ -128,18 +117,6 @@
       "FinOps",
       "SecOps",
       "SRE"
-    ],
-    "status": "Active build"
-  },
-  "mutual-fund-analysis-tracker": {
-    "displayName": "Indian Mutual Fund Tracker",
-    "description": "Daily AMFI NAV pipeline with SQLite provenance and a Postgres mirror, computing returns, risk, and risk-adjusted metrics, published to a Streamlit dashboard and Pages report.",
-    "techStack": [
-      "Python",
-      "SQLite",
-      "Postgres",
-      "Streamlit",
-      "GitHub Actions"
     ],
     "status": "Active build"
   },
