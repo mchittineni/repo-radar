@@ -398,7 +398,7 @@ def update_clone_history(repos_data: list[dict[str, Any]], path: str = CLONES_FI
     anything older. An unreadable file is therefore left alone, never overwritten.
 
     Args:
-        repos_data: Repository statuses; "clones" and "clones_since" are set on each
+        repos_data: Repository statuses; "clones" is set on each
         path: Path to the clone history file
     """
     history_path = Path(path)
@@ -421,7 +421,6 @@ def update_clone_history(repos_data: list[dict[str, Any]], path: str = CLONES_FI
                 days[day] = max(count, days.get(day, 0))
         saved = history.get(repo["name"])
         repo["clones"] = sum(saved.values()) if saved is not None else None
-        repo["clones_since"] = min(saved) if saved else None
 
     if not writable:
         return
@@ -760,8 +759,6 @@ def generate_repo_details(repo: dict[str, Any]) -> str:
     topic_line = " · ".join(f"`{topic}`" for topic in topics[:6]) if topics else "_None_"
 
     clones = format_clones(repo.get("clones"))
-    clones_since = repo.get("clones_since")
-    clones_line = f"{clones} since `{clones_since}`" if clones_since else clones
     # shields.io has no clones endpoint, so this badge carries the saved total itself
     clones_badge = (
         f"\n![Clones](https://img.shields.io/badge/clones-{clones.replace(',', '%2C')}-blue?style=flat-square)"
@@ -796,7 +793,6 @@ def generate_repo_details(repo: dict[str, Any]) -> str:
 | **Commit date** | `{repo.get('commit_date', 'Unknown')}` |
 | **Author** | `{repo.get('author', 'Unknown')}` |
 | **Repo updated** | `{repo.get('last_updated', 'Unknown')}` ({relative_age(repo.get('raw_updated_at'))}) |
-| **Clones** | {clones_line} |
 | **License** | `{license_name}` |
 | **Languages** | {lang_line} |
 | **Topics** | {topic_line} |{stack_row}
