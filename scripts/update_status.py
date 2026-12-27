@@ -762,6 +762,11 @@ def generate_repo_details(repo: dict[str, Any]) -> str:
     clones = format_clones(repo.get("clones"))
     clones_since = repo.get("clones_since")
     clones_line = f"{clones} since `{clones_since}`" if clones_since else clones
+    # shields.io has no clones endpoint, so this badge carries the saved total itself
+    clones_badge = (
+        f"\n![Clones](https://img.shields.io/badge/clones-{clones.replace(',', '%2C')}-blue?style=flat-square)"
+        if repo.get("clones") is not None else ""
+    )
 
     status_chip = f" &nbsp;·&nbsp; <code>{status}</code>" if status else ""
     stack_line = " · ".join(f"`{item}`" for item in tech_stack[:6]) if tech_stack else None
@@ -783,7 +788,7 @@ def generate_repo_details(repo: dict[str, Any]) -> str:
 ![Stars](https://img.shields.io/github/stars/{GH_USERNAME}/{name}?style=flat-square)
 ![Forks](https://img.shields.io/github/forks/{GH_USERNAME}/{name}?style=flat-square)
 ![Issues](https://img.shields.io/github/issues/{GH_USERNAME}/{name}?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/{GH_USERNAME}/{name}?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/{GH_USERNAME}/{name}?style=flat-square){clones_badge}
 
 | | |
 |---|---|
