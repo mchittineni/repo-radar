@@ -35,7 +35,7 @@ pip install -r scripts/requirements.txt
 ## Getting a token
 
 The GitHub API allows only 60 unauthenticated requests per hour, and each tracked repository costs
-about four requests — so a token is effectively required.
+about five requests — so a token is effectively required.
 
 **With the `gh` CLI:**
 
@@ -125,6 +125,7 @@ Environment variables:
 | `CONFIG_FILE` | `data/repos.json` | tracked repository list |
 | `README_FILE` | `README.md` | dashboard file to rewrite |
 | `METADATA_FILE` | `data/repo-metadata.json` | machine-readable export |
+| `CLONES_FILE` | `data/clone-history.json` | daily clone counts, kept because GitHub drops them after 14 days |
 
 `scripts/sync_repos.py` flags:
 
@@ -153,7 +154,7 @@ The script exits early without a token. Export `GH_TOKEN` or create a `.env` fil
 
 **`GitHub API rate limit exceeded`**
 Wait for the reset time in the log, or pass `--force` to push on with what is left. Each repository
-costs roughly four API calls.
+costs roughly five API calls.
 
 **`Repository not found: <name>`**
 The entry in `data/repos.json` was renamed, deleted, or made private. Re-run
@@ -162,6 +163,10 @@ The entry in `data/repos.json` was renamed, deleted, or made private. Re-run
 **No commit is created in Actions**
 The job only commits when files actually changed, and it needs `contents: write` permission (already
 set in the workflow).
+
+**The clones badge is missing**
+Clone traffic is only readable with push access to the repository. Use a classic token from the
+account that owns the repositories, or give a fine-grained token `Administration: read`.
 
 **Only public repositories appear**
 Private repositories need a token with `repo` scope *and*

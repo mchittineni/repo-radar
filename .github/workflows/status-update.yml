@@ -74,7 +74,7 @@ jobs:
           # Check if there are any changes to commit
           if git diff --name-only | grep -q .; then
             echo "Changes detected, committing..."
-            git add README.md data/repos.json data/repo-metadata.json
+            git add README.md data/repos.json data/repo-metadata.json data/clone-history.json
             git commit -m "fix(git-tracker): auto-updated project status with latest changes [skip ci]"
             git push
           else

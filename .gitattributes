@@ -29,6 +29,7 @@ LICENSE  text
 README.md               linguist-generated=true
 data/repos.json         linguist-generated=true
 data/repo-metadata.json linguist-generated=true
+data/clone-history.json linguist-generated=true
 
 # Keep the tracker's own source counted as the project's language.
 scripts/*.py linguist-detectable=true

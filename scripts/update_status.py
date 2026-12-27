@@ -49,6 +49,7 @@ GH_TOKEN = os.getenv("GH_TOKEN")
 CONFIG_FILE = os.getenv("CONFIG_FILE", str(DATA_DIR / "repos.json"))
 README_FILE = os.getenv("README_FILE", str(REPO_ROOT / "README.md"))
 METADATA_FILE = os.getenv("METADATA_FILE", str(DATA_DIR / "repo-metadata.json"))
+CLONES_FILE = os.getenv("CLONES_FILE", str(DATA_DIR / "clone-history.json"))
 DESCRIPTIONS_FILE = os.getenv("DESCRIPTIONS_FILE", str(DATA_DIR / "repo-descriptions.json"))
 API_URL = "https://api.github.com/repos/{}/{}"
 BADGE_TEMPLATE = "![Last Updated](https://img.shields.io/badge/Last%20Updated-{}-blue?style=flat-square)"
@@ -178,6 +179,33 @@ def check_rate_limit(force: bool = False) -> bool:
         logger.warning(f"Could not check rate limit: {e}")
         return True  # Assume it's OK if we can't check
 
+def fetch_clone_days(repo: str) -> dict[str, int] | None:
+    """
+    Fetch daily clone counts, which GitHub keeps for the last 14 days only.
+
+    Traffic needs push access to the repository, so a token without it (such as the
+    one CI uses for pull requests) gets None rather than failing the whole run.
+
+    Args:
+        repo: Repository name
+
+    Returns:
+        Mapping of ISO date to clone count, or None when unavailable
+    """
+    try:
+        response = requests.get(
+            f"{API_URL.format(GH_USERNAME, repo)}/traffic/clones",
+            auth=(GH_USERNAME, GH_TOKEN),
+            timeout=API_TIMEOUT
+        )
+        if response.status_code != 200:
+            logger.warning(f"Clone traffic unavailable for {repo}: HTTP {response.status_code}")
+            return None
+        return {day["timestamp"][:10]: day["count"] for day in response.json()["clones"]}
+    except (requests.RequestException, KeyError, TypeError, ValueError) as e:
+        logger.warning(f"Could not fetch clone traffic for {repo}: {e}")
+        return None
+
 def fetch_repo_status(repo: str, retries: int = MAX_RETRIES) -> dict[str, Any] | None:
     """
     Fetch repository status from GitHub API.
@@ -302,6 +330,7 @@ def fetch_repo_status(repo: str, retries: int = MAX_RETRIES) -> dict[str, Any] |
                 "ci_cd_status": ci_cd_status,
                 "languages": languages[:5],  # Limit to top 5 languages
                 "language_bytes": language_bytes,
+                "clone_days": fetch_clone_days(repo),
                 "license": license_name,
                 "topics": data.get("topics", []),
                 "raw_updated_at": data["updated_at"]  # Keep raw date for sorting
@@ -360,6 +389,49 @@ def load_descriptions(path: str = DESCRIPTIONS_FILE) -> dict[str, dict[str, Any]
         return {}
 
 DESCRIPTIONS: dict[str, dict[str, Any]] = load_descriptions()
+
+def update_clone_history(repos_data: list[dict[str, Any]], path: str = CLONES_FILE) -> None:
+    """
+    Merge the fetched clone counts into the saved history and total them per repository.
+
+    GitHub drops clone data after 14 days, so the history file is the only record of
+    anything older. An unreadable file is therefore left alone, never overwritten.
+
+    Args:
+        repos_data: Repository statuses; "clones" is set on each
+        path: Path to the clone history file
+    """
+    history_path = Path(path)
+    history: dict[str, dict[str, int]] = {}
+    writable = True
+    try:
+        if history_path.exists():
+            history = json.loads(history_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        logger.error(f"Could not read {path}, leaving it untouched: {e}")
+        writable = False
+
+    for repo in repos_data:
+        fetched = repo.get("clone_days")
+        if fetched is not None:
+            days = history.setdefault(repo["name"], {})
+            # Runs overlap, so replace a day's count instead of adding to it. The newest
+            # day is still filling up when it is first saved, hence max().
+            for day, count in fetched.items():
+                days[day] = max(count, days.get(day, 0))
+        saved = history.get(repo["name"])
+        repo["clones"] = sum(saved.values()) if saved is not None else None
+
+    if not writable:
+        return
+    try:
+        # Write then rename, so an interrupted run cannot truncate the history
+        temp_path = history_path.with_name(f"{history_path.name}.tmp")
+        temp_path.write_text(json.dumps(history, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        temp_path.replace(history_path)
+        logger.info(f"Clone history saved to {path}")
+    except OSError as e:
+        logger.error(f"Could not save clone history: {e}")
 
 def normalize_description(text: str | None, max_len: int = 140) -> str:
     """Flatten styled Unicode and trim descriptions for readable README text."""
@@ -676,6 +748,13 @@ def generate_repo_details(repo: dict[str, Any]) -> str:
     ) if languages else "_None detected_"
     topic_line = " · ".join(f"`{topic}`" for topic in topics[:6]) if topics else "_None_"
 
+    clones = repo.get("clones")
+    # shields.io has no clones endpoint, so this badge carries the saved total itself
+    clones_badge = (
+        f"\n![Clones](https://img.shields.io/badge/clones-{format_number(clones).replace(',', '%2C')}-blue?style=flat-square)"
+        if clones is not None else ""
+    )
+
     status_chip = f" &nbsp;·&nbsp; <code>{status}</code>" if status else ""
     stack_line = " · ".join(f"`{item}`" for item in tech_stack[:6]) if tech_stack else None
     stack_row = f"\n| **Tech stack** | {stack_line} |" if stack_line else ""
@@ -696,7 +775,7 @@ def generate_repo_details(repo: dict[str, Any]) -> str:
 ![Stars](https://img.shields.io/github/stars/{GH_USERNAME}/{name}?style=flat-square)
 ![Forks](https://img.shields.io/github/forks/{GH_USERNAME}/{name}?style=flat-square)
 ![Issues](https://img.shields.io/github/issues/{GH_USERNAME}/{name}?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/{GH_USERNAME}/{name}?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/{GH_USERNAME}/{name}?style=flat-square){clones_badge}
 
 | | |
 |---|---|
@@ -735,7 +814,7 @@ Handy switches:
 - `python scripts/sync_repos.py --dry-run` — preview the repository list without writing it
 - `GH_USERNAME=someone-else python scripts/update_status.py` — point the tracker at another account
 
-Tracked account: **@{GH_USERNAME}** · list lives in `data/repos.json` · machine-readable export in `data/repo-metadata.json`.
+Tracked account: **@{GH_USERNAME}** · list lives in `data/repos.json` · machine-readable export in `data/repo-metadata.json` · daily clone counts in `data/clone-history.json`.
 
 </details>"""
 
@@ -892,6 +971,7 @@ def export_json_data(repos_data: list[dict[str, Any]]) -> None:
                 "repo": repo["name"],
                 "stars": repo["stars"],
                 "forks": repo["forks"],
+                "clones": repo.get("clones"),
                 "issues": repo["issues"],
                 "lastUpdated": repo["raw_updated_at"],
                 "lastCommit": repo.get("commit_sha"),
@@ -962,6 +1042,9 @@ def main() -> int:
 
         # Generate markdown and update README
         if statuses:
+            # Add clone totals before anything is exported or rendered
+            update_clone_history(statuses)
+
             # Export data to JSON for potential web interface use
             export_json_data(statuses)
 

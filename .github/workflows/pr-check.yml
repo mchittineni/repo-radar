@@ -92,6 +92,7 @@ jobs:
           GH_USERNAME: ${{ vars.GH_USERNAME || 'mchittineni' }}
           README_FILE: ${{ runner.temp }}/README.generated.md
           METADATA_FILE: ${{ runner.temp }}/repo-metadata.json
+          CLONES_FILE: ${{ runner.temp }}/clone-history.json
         run: python scripts/update_status.py --sort stars --readme "$README_FILE"
 
       - name: 🧪 Assert the generated dashboard is well formed
