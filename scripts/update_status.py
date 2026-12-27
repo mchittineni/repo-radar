@@ -433,10 +433,6 @@ def update_clone_history(repos_data: list[dict[str, Any]], path: str = CLONES_FI
     except OSError as e:
         logger.error(f"Could not save clone history: {e}")
 
-def format_clones(value: int | None) -> str:
-    """Format a clone total, showing a dash when traffic has never been readable."""
-    return "–" if value is None else format_number(value)
-
 def normalize_description(text: str | None, max_len: int = 140) -> str:
     """Flatten styled Unicode and trim descriptions for readable README text."""
     if not text or not text.strip():
@@ -578,16 +574,14 @@ def generate_stat_cards(repos_data: list[dict[str, Any]]) -> str:
     total_stars = sum(repo.get("stars", 0) for repo in repos_data)
     total_forks = sum(repo.get("forks", 0) for repo in repos_data)
     total_issues = sum(repo.get("issues", 0) for repo in repos_data)
-    known_clones = [repo["clones"] for repo in repos_data if repo.get("clones") is not None]
-    total_clones = sum(known_clones) if known_clones else None
     languages = {lang for repo in repos_data for lang in repo.get("language_bytes", {})}
     passing = sum(1 for repo in repos_data if repo.get("ci_cd_status") == "✅")
     hot = sum(1 for repo in repos_data if heat_marker(repo.get("raw_updated_at")) == "🔥")
 
     return "\n".join([
-        "| 📦 Repos | ⭐ Stars | 🍴 Forks | 📥 Clones | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |",
-        "|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|",
-        f"| **{len(repos_data)}** | **{format_number(total_stars)}** | **{format_number(total_forks)}** | **{format_clones(total_clones)}** | **{format_number(total_issues)}** | **{len(languages)}** | **{passing}/{len(repos_data)}** | **{hot}** |",
+        "| 📦 Repos | ⭐ Stars | 🍴 Forks | 🐛 Open issues | 🧠 Languages | ✅ CI green | 🔥 Active now |",
+        "|:--:|:--:|:--:|:--:|:--:|:--:|:--:|",
+        f"| **{len(repos_data)}** | **{format_number(total_stars)}** | **{format_number(total_forks)}** | **{format_number(total_issues)}** | **{len(languages)}** | **{passing}/{len(repos_data)}** | **{hot}** |",
     ])
 
 def language_totals(repos_data: list[dict[str, Any]]) -> dict[str, int]:
@@ -754,11 +748,11 @@ def generate_repo_details(repo: dict[str, Any]) -> str:
     ) if languages else "_None detected_"
     topic_line = " · ".join(f"`{topic}`" for topic in topics[:6]) if topics else "_None_"
 
-    clones = format_clones(repo.get("clones"))
+    clones = repo.get("clones")
     # shields.io has no clones endpoint, so this badge carries the saved total itself
     clones_badge = (
-        f"\n![Clones](https://img.shields.io/badge/clones-{clones.replace(',', '%2C')}-blue?style=flat-square)"
-        if repo.get("clones") is not None else ""
+        f"\n![Clones](https://img.shields.io/badge/clones-{format_number(clones).replace(',', '%2C')}-blue?style=flat-square)"
+        if clones is not None else ""
     )
 
     status_chip = f" &nbsp;·&nbsp; <code>{status}</code>" if status else ""
