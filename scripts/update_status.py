@@ -714,14 +714,13 @@ def generate_summary_table(repos_data: list[dict[str, Any]]) -> str:
     for index, repo in enumerate(repos_data, start=1):
         rank = MEDALS[index - 1] if index <= len(MEDALS) else str(index)
         rows.append(
-            "| {rank} | {heat} [{name}]({url}) | {stars} | {forks} | {clones} | {issues} | {ci} | {age} |".format(
+            "| {rank} | {heat} [{name}]({url}) | {stars} | {forks} | {issues} | {ci} | {age} |".format(
                 rank=rank,
                 heat=heat_marker(repo.get("raw_updated_at")),
                 name=repo["name"],
                 url=repo["url"],
                 stars=format_number(repo.get("stars", 0)),
                 forks=format_number(repo.get("forks", 0)),
-                clones=format_clones(repo.get("clones")),
                 issues=format_number(repo.get("issues", 0)),
                 ci=format_ci_label(repo.get("ci_cd_status", "⚪")),
                 age=relative_age(repo.get("raw_updated_at")),
@@ -729,12 +728,9 @@ def generate_summary_table(repos_data: list[dict[str, Any]]) -> str:
         )
 
     return "\n".join([
-        "| # | Repository | ⭐ | 🍴 | 📥 | 🐛 | CI | Updated |",
-        "|:--:|------------|------:|------:|------:|-------:|:--:|---------|",
+        "| # | Repository | ⭐ | 🍴 | 🐛 | CI | Updated |",
+        "|:--:|------------|------:|------:|-------:|:--:|---------|",
         *rows,
-        "",
-        "<sub>📥 Clones are counted since tracking began, and include automated ones such as CI "
-        "checkouts.</sub>",
     ])
 
 def generate_repo_details(repo: dict[str, Any]) -> str:
