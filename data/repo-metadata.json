@@ -2,143 +2,143 @@
   {
     "repo": "ultimate-devops-guide",
     "stars": 75,
-    "forks": 47,
-    "clones": 1188,
-    "issues": 26,
-    "lastUpdated": "2026-12-27T13:53:00Z",
-    "lastCommit": "0940bd5286c8243e4fa5269200ddfca194441a4f"
+    "forks": 50,
+    "clones": 1393,
+    "issues": 31,
+    "lastUpdated": "2026-12-28T21:00:36Z",
+    "lastCommit": "d9f22bce94667d136930e63c058f14bd6a5b38f7"
   },
   {
     "repo": "ultimate-ai-engineering-guide",
     "stars": 37,
-    "forks": 10,
-    "clones": 552,
-    "issues": 24,
-    "lastUpdated": "2026-12-27T11:22:48Z",
-    "lastCommit": "71ff0fe6f16a347403ba3d09e32de6e8a05c7505"
+    "forks": 14,
+    "clones": 641,
+    "issues": 28,
+    "lastUpdated": "2026-12-28T18:09:12Z",
+    "lastCommit": "74fc4e550dc949fc98dfb7319dd25f5142cdf981"
   },
   {
     "repo": "fde-from-scratch",
     "stars": 13,
-    "forks": 16,
-    "clones": 604,
-    "issues": 23,
-    "lastUpdated": "2026-12-27T13:40:07Z",
-    "lastCommit": "8d36ae9c2f2c9b66fca20cbf413614ee2596a7f2"
+    "forks": 17,
+    "clones": 741,
+    "issues": 20,
+    "lastUpdated": "2026-12-28T18:09:12Z",
+    "lastCommit": "aee1138bd1f80e338868d7835b63ce730c8b6ac8"
   },
   {
     "repo": "ultimate-platform-engineering-guide",
     "stars": 7,
-    "forks": 9,
-    "clones": 557,
-    "issues": 29,
-    "lastUpdated": "2026-12-27T11:31:41Z",
-    "lastCommit": "b9517f2a3bcf431a94fa445a9afcacf956cabaa2"
+    "forks": 10,
+    "clones": 634,
+    "issues": 34,
+    "lastUpdated": "2026-12-28T13:18:21Z",
+    "lastCommit": "6b7031e7369d0cc72718952898938488da0c27fa"
   },
   {
     "repo": "mchittineni",
     "stars": 4,
     "forks": 1,
-    "clones": 310,
+    "clones": 325,
     "issues": 0,
     "lastUpdated": "2026-11-12T04:46:57Z",
-    "lastCommit": "651082387d6dd804c1e9d2b7ae9ef4785600ed5a"
+    "lastCommit": "5fa1b90e9c419ecc380341300762bcafe4694d2c"
   },
   {
     "repo": "india-village-finder",
     "stars": 4,
-    "forks": 9,
-    "clones": 3396,
+    "forks": 11,
+    "clones": 4043,
     "issues": 81,
-    "lastUpdated": "2026-12-27T13:26:03Z",
-    "lastCommit": "dc7427ceb843f842850019f02e7ff6bc36a8d2cf"
+    "lastUpdated": "2026-12-28T21:00:37Z",
+    "lastCommit": "e67d3c649f2b7da4cb8e86ebe933ee4a438018c7"
   },
   {
-    "repo": "repo-radar",
-    "stars": 2,
-    "forks": 0,
-    "clones": 438,
-    "issues": 0,
-    "lastUpdated": "2026-12-03T15:24:51Z",
-    "lastCommit": "f6c5f76de29db3b55156671f6c653b2b1f00adbf"
+    "repo": "cloud-platform-skills",
+    "stars": 3,
+    "forks": 8,
+    "clones": 1784,
+    "issues": 21,
+    "lastUpdated": "2026-12-29T06:23:28Z",
+    "lastCommit": "79accd5e3ff73f4504a932b74fe87dd307381003"
   },
   {
     "repo": "tf-arch-diagram-generator",
     "stars": 2,
-    "forks": 14,
-    "clones": 861,
-    "issues": 39,
-    "lastUpdated": "2026-12-27T15:47:52Z",
-    "lastCommit": "7bdae945f9c4df0438991b8a463905d20083ddd0"
-  },
-  {
-    "repo": "cloud-platform-skills",
-    "stars": 2,
-    "forks": 7,
-    "clones": 1612,
-    "issues": 20,
-    "lastUpdated": "2026-12-27T11:30:23Z",
-    "lastCommit": "371a5b1c18f24102b84f3a175fa2e678e2bad241"
+    "forks": 19,
+    "clones": 1394,
+    "issues": 31,
+    "lastUpdated": "2026-12-28T21:10:29Z",
+    "lastCommit": "4e9a6a35df0d45ee4ef71d77045d901fb8896fe2"
   },
   {
     "repo": "iacsecbench",
     "stars": 2,
-    "forks": 2,
-    "clones": 242,
+    "forks": 3,
+    "clones": 424,
     "issues": 18,
-    "lastUpdated": "2026-12-26T17:58:39Z",
-    "lastCommit": "c5b39422279a9edc33fe19916c94419437dc872a"
+    "lastUpdated": "2026-12-28T21:00:38Z",
+    "lastCommit": "f7585a082d1b364a5565d49ffd2dcdc8289778d1"
   },
   {
     "repo": "mchittineni-portfolio",
     "stars": 2,
     "forks": 0,
-    "clones": 145,
-    "issues": 0,
+    "clones": 160,
+    "issues": 1,
     "lastUpdated": "2026-10-27T12:02:19Z",
     "lastCommit": "c92a29e6aa45fdbdb52fe189edb92a450ce1d256"
+  },
+  {
+    "repo": "repo-radar",
+    "stars": 2,
+    "forks": 0,
+    "clones": 492,
+    "issues": 0,
+    "lastUpdated": "2026-12-03T15:24:51Z",
+    "lastCommit": "63606177fb17d3a0296a7a0bb840bad4cfe2f202"
   },
   {
     "repo": "uk-river-flow",
     "stars": 2,
     "forks": 0,
-    "clones": 323,
+    "clones": 327,
     "issues": 0,
     "lastUpdated": "2026-12-03T15:29:23Z",
     "lastCommit": "790fe1209c20b3b5ae8d7071ce28eb1250a1defd"
   },
   {
-    "repo": "certops",
-    "stars": 1,
-    "forks": 7,
-    "clones": 561,
-    "issues": 44,
-    "lastUpdated": "2026-12-27T13:26:11Z",
-    "lastCommit": "fd79b3c77a84bbb615768d4af9b459a093cfd708"
-  },
-  {
     "repo": "homebrew-tap",
     "stars": 1,
     "forks": 0,
-    "clones": 66,
+    "clones": 120,
     "issues": 0,
     "lastUpdated": "2026-11-02T10:50:09Z",
-    "lastCommit": "df59c33cb77af3af486b06303b493aebb6557d40"
+    "lastCommit": "c66e5e8587f4c510816869b1cc79c9fb57e4d206"
+  },
+  {
+    "repo": "certops",
+    "stars": 1,
+    "forks": 10,
+    "clones": 801,
+    "issues": 38,
+    "lastUpdated": "2026-12-28T21:00:38Z",
+    "lastCommit": "7aa76898c7d10ee05664ddd8fcdb88e45e2f414d"
   },
   {
     "repo": "bengaluru-traffic",
     "stars": 1,
-    "forks": 14,
-    "clones": 712,
-    "issues": 11,
-    "lastUpdated": "2026-12-27T15:39:22Z",
-    "lastCommit": "0df14f264eb78b434502fe50679defeeea59385d"
+    "forks": 16,
+    "clones": 829,
+    "issues": 12,
+    "lastUpdated": "2026-12-28T18:12:06Z",
+    "lastCommit": "a98fc6c5a521bcbf7d113d1c8b0337915d4b4d68"
   },
   {
     "repo": "sports-monitor",
     "stars": 1,
     "forks": 0,
-    "clones": 277,
+    "clones": 278,
     "issues": 55,
     "lastUpdated": "2026-12-26T12:24:20Z",
     "lastCommit": "466a48ebf3424dcea09f747faec55744c2bdbab3"
@@ -156,7 +156,7 @@
     "repo": "community-tic-tac-toe",
     "stars": 1,
     "forks": 0,
-    "clones": 55,
+    "clones": 56,
     "issues": 0,
     "lastUpdated": "2026-12-15T14:26:53Z",
     "lastCommit": "3b2ad0d95fb21fcff757ad328474c86b8b44a0c1"
@@ -165,52 +165,52 @@
     "repo": "Terraform-Scripts",
     "stars": 1,
     "forks": 1,
-    "clones": 72,
+    "clones": 73,
     "issues": 10,
     "lastUpdated": "2026-12-26T12:24:15Z",
     "lastCommit": "fd014b885699ef489b89b24c36219b1e0a1b83a1"
   },
   {
+    "repo": "tariff-beacon",
+    "stars": 0,
+    "forks": 4,
+    "clones": 1120,
+    "issues": 91,
+    "lastUpdated": "2026-12-28T18:09:14Z",
+    "lastCommit": "8fe00250411acd92bfda485921c4153c497dbecf"
+  },
+  {
+    "repo": "real-devops-interviews",
+    "stars": 0,
+    "forks": 3,
+    "clones": 230,
+    "issues": 32,
+    "lastUpdated": "2026-12-28T18:09:12Z",
+    "lastCommit": "de1507ecbaceb7e9dcb51ed9d3675046d920f049"
+  },
+  {
     "repo": "issue-radar",
     "stars": 0,
     "forks": 0,
-    "clones": 560,
+    "clones": 583,
     "issues": 0,
     "lastUpdated": "2026-12-18T11:18:05Z",
-    "lastCommit": "126fdc41b193093cff22ae472a558b2600b082ed"
+    "lastCommit": "70d4cbb113e91addf604e329fb411ae463bb10b6"
   },
   {
     "repo": "aws-platform-engineering-lab",
     "stars": 0,
     "forks": 0,
-    "clones": 145,
+    "clones": 153,
     "issues": 32,
     "lastUpdated": "2026-12-26T12:24:41Z",
     "lastCommit": "2f2b8cebc20187e5a3a0c263739020b85f919b38"
   },
   {
-    "repo": "tariff-beacon",
-    "stars": 0,
-    "forks": 2,
-    "clones": 1041,
-    "issues": 88,
-    "lastUpdated": "2026-12-27T11:31:43Z",
-    "lastCommit": "1f00dc225d173da5f03fbe435abedb15626af29e"
-  },
-  {
-    "repo": "real-devops-interviews",
-    "stars": 0,
-    "forks": 2,
-    "clones": 211,
-    "issues": 30,
-    "lastUpdated": "2026-12-26T17:47:06Z",
-    "lastCommit": "857e48692d19d63cb85910b16dbae8a6666c7ca5"
-  },
-  {
     "repo": "blast-radius-check",
     "stars": 0,
     "forks": 1,
-    "clones": 211,
+    "clones": 212,
     "issues": 0,
     "lastUpdated": "2026-12-26T12:24:27Z",
     "lastCommit": "b2e571ce3db28b4b0a02eae478dd582e32f63e0e"
@@ -219,7 +219,7 @@
     "repo": "gke-terraform",
     "stars": 0,
     "forks": 0,
-    "clones": 107,
+    "clones": 108,
     "issues": 28,
     "lastUpdated": "2026-12-26T12:24:39Z",
     "lastCommit": "d91d3b330a5ea02443b351f6aad671e791fdb269"
@@ -228,7 +228,7 @@
     "repo": "blast-radius-indexer",
     "stars": 0,
     "forks": 0,
-    "clones": 220,
+    "clones": 222,
     "issues": 0,
     "lastUpdated": "2026-12-26T12:24:25Z",
     "lastCommit": "eb0e5ce612dabf3a400aa86a784dc343298cd698"
@@ -237,7 +237,7 @@
     "repo": "sprocketry",
     "stars": 0,
     "forks": 0,
-    "clones": 187,
+    "clones": 191,
     "issues": 25,
     "lastUpdated": "2026-12-26T12:24:09Z",
     "lastCommit": "2f22234a59b9a04c205f5f05ab2dc39a6aedda61"
@@ -246,7 +246,7 @@
     "repo": "aks-terraform",
     "stars": 0,
     "forks": 0,
-    "clones": 93,
+    "clones": 94,
     "issues": 26,
     "lastUpdated": "2026-12-26T12:24:38Z",
     "lastCommit": "818cb2149688b00dd9646a3abe28adebc40a34ba"
@@ -255,7 +255,7 @@
     "repo": ".github",
     "stars": 0,
     "forks": 0,
-    "clones": 36,
+    "clones": 37,
     "issues": 0,
     "lastUpdated": "2026-12-24T12:42:38Z",
     "lastCommit": "d3fd64595f88058b5ec6c122286695109399b155"
